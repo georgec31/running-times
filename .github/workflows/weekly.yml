@@ -1,0 +1,35 @@
+# Every Monday morning: check the Wikipedia top 25 lists (check.py), save the latest copy (state.json),
+# and if anything is new, open an issue in this repository, which GitHub emails to you.
+name: Weekly running times check
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"        # 07:00 UTC every Monday
+  workflow_dispatch:            # adds a "Run workflow" button on the Actions tab, for trying it out
+
+permissions:
+  contents: write               # to save state.json
+  issues: write                 # to open the issue
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check Wikipedia
+        run: python3 check.py
+
+      - name: Save the latest lists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "Running times: lists as of $(date -u +%F)"
+          git push
+
+      - name: Open an issue if there's news
+        if: hashFiles('report.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Running times: $(date -u +'%-d %B %Y')" --body-file report.md

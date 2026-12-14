@@ -1,0 +1,4518 @@
+{
+ "100 m | Men": [
+  {
+   "time": "9.58",
+   "athlete": "Usain Bolt",
+   "date": "16 August 2009",
+   "place": "Berlin"
+  },
+  {
+   "time": "9.63",
+   "athlete": "Bolt #2",
+   "date": "5 August 2012",
+   "place": "London"
+  },
+  {
+   "time": "9.69",
+   "athlete": "Bolt #3",
+   "date": "16 August 2008",
+   "place": "Beijing"
+  },
+  {
+   "time": "9.69",
+   "athlete": "Tyson Gay",
+   "date": "20 September 2009",
+   "place": "Shanghai"
+  },
+  {
+   "time": "9.69",
+   "athlete": "Yohan Blake",
+   "date": "23 August 2012",
+   "place": "Lausanne"
+  },
+  {
+   "time": "9.71",
+   "athlete": "Gay #2",
+   "date": "16 August 2009",
+   "place": "Berlin"
+  },
+  {
+   "time": "9.72",
+   "athlete": "Bolt #4",
+   "date": "31 May 2008",
+   "place": "New York City"
+  },
+  {
+   "time": "9.72",
+   "athlete": "Asafa Powell",
+   "date": "2 September 2008",
+   "place": "Lausanne"
+  },
+  {
+   "time": "9.74",
+   "athlete": "Powell #2",
+   "date": "9 September 2007",
+   "place": "Rieti"
+  },
+  {
+   "time": "9.74",
+   "athlete": "Justin Gatlin",
+   "date": "15 May 2015",
+   "place": "Doha"
+  },
+  {
+   "time": "9.75",
+   "athlete": "Blake #2",
+   "date": "29 June 2012",
+   "place": "Kingston"
+  },
+  {
+   "time": "9.75",
+   "athlete": "Blake #3",
+   "date": "5 August 2012",
+   "place": "London"
+  },
+  {
+   "time": "9.75",
+   "athlete": "Gatlin #2",
+   "date": "4 June 2015",
+   "place": "Rome"
+  },
+  {
+   "time": "9.75",
+   "athlete": "Gatlin #3",
+   "date": "9 July 2015",
+   "place": "Lausanne"
+  },
+  {
+   "time": "9.75",
+   "athlete": "Kishane Thompson",
+   "date": "27 June 2025",
+   "place": "Kingston"
+  },
+  {
+   "time": "9.76",
+   "athlete": "Bolt #5",
+   "date": "3 May 2008",
+   "place": "Kingston"
+  },
+  {
+   "time": "9.76",
+   "athlete": "Bolt #6",
+   "date": "16 September 2011",
+   "place": "Brussels"
+  },
+  {
+   "time": "9.76",
+   "athlete": "Bolt #7",
+   "date": "31 May 2012",
+   "place": "Rome"
+  },
+  {
+   "time": "9.76",
+   "athlete": "Blake #4",
+   "date": "30 August 2012",
+   "place": "Zurich"
+  },
+  {
+   "time": "9.76",
+   "athlete": "Christian Coleman",
+   "date": "28 September 2019",
+   "place": "Doha"
+  },
+  {
+   "time": "9.76",
+   "athlete": "Trayvon Bromell",
+   "date": "18 September 2021",
+   "place": "Nairobi"
+  },
+  {
+   "time": "9.76",
+   "athlete": "Fred Kerley",
+   "date": "24 June 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Powell #3",
+   "date": "14 June 2005",
+   "place": "Athens"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Powell #4",
+   "date": "11 June 2006",
+   "place": "Gateshead"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Powell #5",
+   "date": "18 August 2006",
+   "place": "Zurich"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Gay #3",
+   "date": "28 June 2008",
+   "place": "Eugene"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Bolt #8",
+   "date": "5 September 2008",
+   "place": "Brussels"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Powell #6",
+   "date": "7 September 2008",
+   "place": "Rieti"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Gay #4",
+   "date": "10 July 2009",
+   "place": "Rome"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Bolt #9",
+   "date": "11 August 2013",
+   "place": "Moscow"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Gatlin #4",
+   "date": "5 September 2014",
+   "place": "Brussels"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Gatlin #5",
+   "date": "23 August 2015",
+   "place": "Beijing"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Bromell #2",
+   "date": "5 June 2021",
+   "place": "Miramar"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Ferdinand Omanyala",
+   "date": "18 September 2021",
+   "place": "Nairobi"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Kerley #2",
+   "date": "24 June 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "9.77",
+   "athlete": "K. Thompson #2",
+   "date": "28 June 2024",
+   "place": "Kingston"
+  },
+  {
+   "time": "9.77",
+   "athlete": "Oblique Seville",
+   "date": "14 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "9.78",
+   "athlete": "Nesta Carter",
+   "date": "29 August 2010",
+   "place": "Rieti"
+  },
+  {
+   "time": "9.79",
+   "athlete": "Maurice Greene",
+   "date": "16 June 1999",
+   "place": "Athens"
+  },
+  {
+   "time": "9.79",
+   "athlete": "Noah Lyles",
+   "date": "4 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "9.79",
+   "athlete": "Kenny Bednarek",
+   "date": "1 August 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "9.80",
+   "athlete": "Steve Mullings",
+   "date": "4 June 2011",
+   "place": "Eugene"
+  },
+  {
+   "time": "9.80",
+   "athlete": "Marcell Jacobs",
+   "date": "1 August 2021",
+   "place": "Tokyo"
+  },
+  {
+   "time": "9.82",
+   "athlete": "Richard Thompson",
+   "date": "21 June 2014",
+   "place": "Port of Spain"
+  },
+  {
+   "time": "9.82",
+   "athlete": "Akani Simbine",
+   "date": "4 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "9.82",
+   "athlete": "Bryan Levell",
+   "date": "23 July 2025",
+   "place": "Eisenstadt"
+  },
+  {
+   "time": "9.82",
+   "athlete": "Courtney Lindsey",
+   "date": "1 August 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "9.83",
+   "athlete": "Su Bingtian",
+   "date": "1 August 2021",
+   "place": "Tokyo"
+  },
+  {
+   "time": "9.83",
+   "athlete": "Ronnie Baker",
+   "date": "1 August 2021",
+   "place": "Tokyo"
+  },
+  {
+   "time": "9.83",
+   "athlete": "Zharnel Hughes",
+   "date": "24 June 2023",
+   "place": "New York City"
+  },
+  {
+   "time": "9.83",
+   "athlete": "T'Mars McCallum",
+   "date": "1 August 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "9.83",
+   "athlete": "Emmanuel Eseme",
+   "date": "28 July 2026",
+   "place": "Glasgow"
+  }
+ ],
+ "100 m | Women": [
+  {
+   "time": "10.49",
+   "athlete": "Florence Griffith Joyner",
+   "date": "16 July 1988",
+   "place": "Indianapolis"
+  },
+  {
+   "time": "10.54",
+   "athlete": "Elaine Thompson-Herah",
+   "date": "21 August 2021",
+   "place": "Eugene"
+  },
+  {
+   "time": "10.60",
+   "athlete": "Shelly-Ann Fraser-Pryce",
+   "date": "26 August 2021",
+   "place": "Lausanne"
+  },
+  {
+   "time": "10.61",
+   "athlete": "Griffith Joyner #2",
+   "date": "17 July 1988",
+   "place": "Indianapolis"
+  },
+  {
+   "time": "10.61",
+   "athlete": "Thompson-Herah #2",
+   "date": "31 July 2021",
+   "place": "Tokyo"
+  },
+  {
+   "time": "10.61",
+   "athlete": "Melissa Jefferson-Wooden",
+   "date": "14 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "10.62",
+   "athlete": "Griffith Joyner #3",
+   "date": "24 September 1988",
+   "place": "Seoul"
+  },
+  {
+   "time": "10.62",
+   "athlete": "Fraser-Pryce #2",
+   "date": "10 August 2022",
+   "place": "Monaco"
+  },
+  {
+   "time": "10.62",
+   "athlete": "Jefferson-Wooden #2",
+   "date": "12 September 2026",
+   "place": "Budapest"
+  },
+  {
+   "time": "10.63",
+   "athlete": "Fraser-Pryce #3",
+   "date": "5 June 2021",
+   "place": "Kingston"
+  },
+  {
+   "time": "10.63",
+   "athlete": "Adaejah Hodge",
+   "date": "11 June 2026",
+   "place": "Eugene"
+  },
+  {
+   "time": "10.64",
+   "athlete": "Carmelita Jeter",
+   "date": "20 September 2009",
+   "place": "Shanghai"
+  },
+  {
+   "time": "10.64",
+   "athlete": "Thompson-Herah #3",
+   "date": "26 August 2021",
+   "place": "Lausanne"
+  },
+  {
+   "time": "10.65",
+   "athlete": "Marion Jones",
+   "date": "12 September 1998",
+   "place": "Johannesburg"
+  },
+  {
+   "time": "10.65",
+   "athlete": "Thompson-Herah #4",
+   "date": "9 September 2021",
+   "place": "Zurich"
+  },
+  {
+   "time": "10.65",
+   "athlete": "Fraser-Pryce #4",
+   "date": "8 September 2022",
+   "place": "Zurich"
+  },
+  {
+   "time": "10.65",
+   "athlete": "Shericka Jackson",
+   "date": "7 July 2023",
+   "place": "Kingston"
+  },
+  {
+   "time": "10.65",
+   "athlete": "Sha'Carri Richardson",
+   "date": "21 August 2023",
+   "place": "Budapest"
+  },
+  {
+   "time": "10.65",
+   "athlete": "Jefferson-Wooden #3",
+   "date": "1 August 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "10.66",
+   "athlete": "Fraser-Pryce #5",
+   "date": "6 August 2022",
+   "place": "Chorzów"
+  },
+  {
+   "time": "10.66",
+   "athlete": "Jefferson-Wooden #4",
+   "date": "16 August 2025",
+   "place": "Chorzów"
+  },
+  {
+   "time": "10.67",
+   "athlete": "Jeter #2",
+   "date": "13 September 2009",
+   "place": "Thessaloniki"
+  },
+  {
+   "time": "10.67",
+   "athlete": "Fraser-Pryce #6",
+   "date": "7 May 2022",
+   "place": "Nairobi"
+  },
+  {
+   "time": "10.67",
+   "athlete": "Fraser-Pryce #7",
+   "date": "18 June 2022",
+   "place": "Paris"
+  },
+  {
+   "time": "10.67",
+   "athlete": "Fraser-Pryce #8",
+   "date": "17 July 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "10.67",
+   "athlete": "Fraser-Pryce #9",
+   "date": "8 August 2022",
+   "place": "Székesfehérvár"
+  },
+  {
+   "time": "10.70",
+   "athlete": "Julien Alfred",
+   "date": "27 August 2026",
+   "place": "Zurich"
+  },
+  {
+   "time": "10.72",
+   "athlete": "Marie Josée Ta Lou",
+   "date": "10 August 2022",
+   "place": "Monaco"
+  },
+  {
+   "time": "10.73",
+   "athlete": "Christine Arron",
+   "date": "19 August 1998",
+   "place": "Budapest"
+  },
+  {
+   "time": "10.74",
+   "athlete": "Merlene Ottey",
+   "date": "7 September 1996",
+   "place": "Milan"
+  },
+  {
+   "time": "10.74",
+   "athlete": "English Gardner",
+   "date": "3 July 2016",
+   "place": "Eugene"
+  },
+  {
+   "time": "10.75",
+   "athlete": "Kerron Stewart",
+   "date": "10 July 2009",
+   "place": "Rome"
+  },
+  {
+   "time": "10.76",
+   "athlete": "Evelyn Ashford",
+   "date": "22 August 1984",
+   "place": "Zurich"
+  },
+  {
+   "time": "10.76",
+   "athlete": "Veronica Campbell-Brown",
+   "date": "31 May 2011",
+   "place": "Ostrava"
+  },
+  {
+   "time": "10.76",
+   "athlete": "Tina Clayton",
+   "date": "14 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "10.77",
+   "athlete": "Irina Privalova",
+   "date": "6 July 1994",
+   "place": "Lausanne"
+  },
+  {
+   "time": "10.77",
+   "athlete": "Ivet Lalova",
+   "date": "19 June 2004",
+   "place": "Plovdiv"
+  },
+  {
+   "time": "10.77",
+   "athlete": "Jacious Sears",
+   "date": "13 April 2024",
+   "place": "Gainesville"
+  },
+  {
+   "time": "10.78",
+   "athlete": "Dawn Sowell",
+   "date": "3 June 1989",
+   "place": "Provo"
+  },
+  {
+   "time": "10.78",
+   "athlete": "Torri Edwards",
+   "date": "28 June 2008",
+   "place": "Eugene"
+  },
+  {
+   "time": "10.78",
+   "athlete": "Murielle Ahouré",
+   "date": "11 June 2016",
+   "place": "Montverde"
+  },
+  {
+   "time": "10.78",
+   "athlete": "Tianna Bartoletta",
+   "date": "3 July 2016",
+   "place": "Eugene"
+  },
+  {
+   "time": "10.78",
+   "athlete": "Tori Bowie",
+   "date": "3 July 2016",
+   "place": "Eugene"
+  }
+ ],
+ "200 m | Men": [
+  {
+   "time": "19.19",
+   "athlete": "Usain Bolt",
+   "date": "20 August 2009",
+   "place": "Berlin"
+  },
+  {
+   "time": "19.26",
+   "athlete": "Yohan Blake",
+   "date": "16 September 2011",
+   "place": "Brussels"
+  },
+  {
+   "time": "19.30",
+   "athlete": "Bolt #2",
+   "date": "20 August 2008",
+   "place": "Beijing"
+  },
+  {
+   "time": "19.31",
+   "athlete": "Noah Lyles",
+   "date": "21 July 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "19.32",
+   "athlete": "Michael Johnson",
+   "date": "1 August 1996",
+   "place": "Atlanta"
+  },
+  {
+   "time": "19.32",
+   "athlete": "Bolt #3",
+   "date": "9 August 2012",
+   "place": "London"
+  },
+  {
+   "time": "19.40",
+   "athlete": "Bolt #4",
+   "date": "3 September 2011",
+   "place": "Daegu"
+  },
+  {
+   "time": "19.44",
+   "athlete": "Blake #2",
+   "date": "9 August 2012",
+   "place": "London"
+  },
+  {
+   "time": "19.46",
+   "athlete": "Lyles #2",
+   "date": "10 August 2022",
+   "place": "Monaco"
+  },
+  {
+   "time": "19.46",
+   "athlete": "Letsile Tebogo",
+   "date": "8 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "19.47",
+   "athlete": "Lyles #3",
+   "date": "23 July 2023",
+   "place": "London"
+  },
+  {
+   "time": "19.49",
+   "athlete": "Erriyon Knighton",
+   "date": "30 April 2022",
+   "place": "Baton Rouge"
+  },
+  {
+   "time": "19.50",
+   "athlete": "Tebogo #2",
+   "date": "23 July 2023",
+   "place": "London"
+  },
+  {
+   "time": "19.50",
+   "athlete": "Lyles #4",
+   "date": "5 July 2019",
+   "place": "Lausanne"
+  },
+  {
+   "time": "19.51",
+   "athlete": "Lyles #5",
+   "date": "18 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "19.52",
+   "athlete": "Lyles #6",
+   "date": "21 August 2021",
+   "place": "Eugene"
+  },
+  {
+   "time": "19.52",
+   "athlete": "Lyles #7",
+   "date": "8 September 2022",
+   "place": "Zürich"
+  },
+  {
+   "time": "19.52",
+   "athlete": "Lyles #8",
+   "date": "25 August 2023",
+   "place": "Budapest"
+  },
+  {
+   "time": "19.52",
+   "athlete": "Lyles #9",
+   "date": "19 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "19.52",
+   "athlete": "Kenny Bednarek",
+   "date": "13 September 2026",
+   "place": "Budapest"
+  },
+  {
+   "time": "19.53",
+   "athlete": "Walter Dix",
+   "date": "16 September 2011",
+   "place": "Brussels"
+  },
+  {
+   "time": "19.53",
+   "athlete": "Lyles #10",
+   "date": "29 June 2024",
+   "place": "Eugene"
+  },
+  {
+   "time": "19.54",
+   "athlete": "Blake #3",
+   "date": "7 September 2012",
+   "place": "Brussels"
+  },
+  {
+   "time": "19.55",
+   "athlete": "Bolt #5",
+   "date": "27 August 2015",
+   "place": "Beijing"
+  },
+  {
+   "time": "19.55",
+   "athlete": "Tebogo #3",
+   "date": "5 September 2024",
+   "place": "Zürich"
+  },
+  {
+   "time": "19.57",
+   "athlete": "Justin Gatlin",
+   "date": "28 June 2015",
+   "place": "Eugene"
+  },
+  {
+   "time": "19.58",
+   "athlete": "Tyson Gay",
+   "date": "30 May 2009",
+   "place": "New York City"
+  },
+  {
+   "time": "19.62",
+   "athlete": "Andre De Grasse",
+   "date": "4 August 2021",
+   "place": "Tokyo"
+  },
+  {
+   "time": "19.63",
+   "athlete": "Xavier Carter",
+   "date": "11 July 2006",
+   "place": "Lausanne"
+  },
+  {
+   "time": "19.63",
+   "athlete": "Reynier Mena",
+   "date": "3 July 2022",
+   "place": "La Chaux-de-Fonds"
+  },
+  {
+   "time": "19.63",
+   "athlete": "Jaiden Reid",
+   "date": "12 June 2026",
+   "place": "Eugene"
+  },
+  {
+   "time": "19.64",
+   "athlete": "Bryan Levell",
+   "date": "19 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "19.65",
+   "athlete": "Wallace Spearmon",
+   "date": "28 September 2006",
+   "place": "Daegu"
+  },
+  {
+   "time": "19.67",
+   "athlete": "Gout Gout",
+   "date": "12 April 2026",
+   "place": "Sydney"
+  },
+  {
+   "time": "19.68",
+   "athlete": "Frankie Fredericks",
+   "date": "1 August 1996",
+   "place": "Atlanta"
+  },
+  {
+   "time": "19.69",
+   "athlete": "Clarence Munyai",
+   "date": "16 March 2018",
+   "place": "Pretoria"
+  },
+  {
+   "time": "19.70",
+   "athlete": "Michael Norman",
+   "date": "6 June 2019",
+   "place": "Rome"
+  },
+  {
+   "time": "19.71",
+   "athlete": "Courtney Lindsey",
+   "date": "20 April 2024",
+   "place": "Nairobi"
+  },
+  {
+   "time": "19.72",
+   "athlete": "Pietro Mennea",
+   "date": "12 September 1979",
+   "place": "Mexico City"
+  },
+  {
+   "time": "19.73",
+   "athlete": "Michael Marsh",
+   "date": "5 August 1992",
+   "place": "Barcelona"
+  },
+  {
+   "time": "19.73",
+   "athlete": "Divine Oduduru",
+   "date": "7 June 2019",
+   "place": "Austin"
+  },
+  {
+   "time": "19.73",
+   "athlete": "Zharnel Hughes",
+   "date": "23 July 2023",
+   "place": "London"
+  },
+  {
+   "time": "19.73",
+   "athlete": "T'Mars McCallum",
+   "date": "12 July 2025",
+   "place": "Memphis"
+  }
+ ],
+ "200 m | Women": [
+  {
+   "time": "21.34",
+   "athlete": "Florence Griffith Joyner",
+   "date": "29 September 1988",
+   "place": "Seoul"
+  },
+  {
+   "time": "21.41",
+   "athlete": "Shericka Jackson",
+   "date": "25 August 2023",
+   "place": "Budapest"
+  },
+  {
+   "time": "21.45",
+   "athlete": "Jackson #2",
+   "date": "21 July 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "21.47",
+   "athlete": "Melissa Jefferson-Wooden",
+   "date": "13 September 2026",
+   "place": "Budapest"
+  },
+  {
+   "time": "21.48",
+   "athlete": "Jackson #3",
+   "date": "8 September 2023",
+   "place": "Brussels"
+  },
+  {
+   "time": "21.51",
+   "athlete": "Julien Alfred",
+   "date": "10 July 2026",
+   "place": "Monaco"
+  },
+  {
+   "time": "21.53",
+   "athlete": "Elaine Thompson-Herah",
+   "date": "3 August 2021",
+   "place": "Tokyo"
+  },
+  {
+   "time": "21.55",
+   "athlete": "Jackson #4",
+   "date": "26 June 2022",
+   "place": "Kingston"
+  },
+  {
+   "time": "21.56",
+   "athlete": "Griffith Joyner #2",
+   "date": "29 September 1988",
+   "place": "Seoul"
+  },
+  {
+   "time": "21.57",
+   "athlete": "Jackson #5",
+   "date": "17 September 2023",
+   "place": "Eugene"
+  },
+  {
+   "time": "21.60",
+   "athlete": "Gabby Thomas",
+   "date": "9 July 2023",
+   "place": "Eugene"
+  },
+  {
+   "time": "21.61",
+   "athlete": "Thomas #2",
+   "date": "26 June 2021",
+   "place": "Eugene"
+  },
+  {
+   "time": "21.62",
+   "athlete": "Marion Jones",
+   "date": "11 September 1998",
+   "place": "Johannesburg"
+  },
+  {
+   "time": "21.63",
+   "athlete": "Dafne Schippers",
+   "date": "28 August 2015",
+   "place": "Beijing"
+  },
+  {
+   "time": "21.64",
+   "athlete": "Merlene Ottey",
+   "date": "13 September 1991",
+   "place": "Brussels"
+  },
+  {
+   "time": "21.66",
+   "athlete": "Ottey #2",
+   "date": "15 August 1990",
+   "place": "Zürich"
+  },
+  {
+   "time": "21.66",
+   "athlete": "Thompson-Herah #2",
+   "date": "28 August 2015",
+   "place": "Beijing"
+  },
+  {
+   "time": "21.66",
+   "athlete": "Thompson-Herah #3",
+   "date": "2 August 2021",
+   "place": "Tokyo"
+  },
+  {
+   "time": "21.66",
+   "athlete": "Alfred #2",
+   "date": "18 July 2026",
+   "place": "London"
+  },
+  {
+   "time": "21.67",
+   "athlete": "Jackson #6",
+   "date": "19 July 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "21.68",
+   "athlete": "Jefferson-Wooden #2",
+   "date": "19 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "21.68",
+   "athlete": "Adaejah Hodge",
+   "date": "13 June 2026",
+   "place": "Eugene"
+  },
+  {
+   "time": "21.69",
+   "athlete": "Allyson Felix",
+   "date": "30 June 2012",
+   "place": "Eugene"
+  },
+  {
+   "time": "21.69",
+   "athlete": "Jefferson-Wooden #3",
+   "date": "26 July 2026",
+   "place": "New York City"
+  },
+  {
+   "time": "21.70",
+   "athlete": "Thomas #3",
+   "date": "6 June 2026",
+   "place": "College Station"
+  },
+  {
+   "time": "21.71",
+   "athlete": "Marita Koch",
+   "date": "10 June 1979",
+   "place": "Karl-Marx-Stadt"
+  },
+  {
+   "time": "21.71",
+   "athlete": "Heike Drechsler",
+   "date": "29 June 1986",
+   "place": "Jena"
+  },
+  {
+   "time": "21.72",
+   "athlete": "Grace Jackson",
+   "date": "29 September 1988",
+   "place": "Seoul"
+  },
+  {
+   "time": "21.72",
+   "athlete": "Gwen Torrence",
+   "date": "5 August 1992",
+   "place": "Barcelona"
+  },
+  {
+   "time": "21.74",
+   "athlete": "Marlies Göhr",
+   "date": "3 June 1984",
+   "place": "Erfurt"
+  },
+  {
+   "time": "21.74",
+   "athlete": "Silke Gladisch",
+   "date": "3 September 1987",
+   "place": "Rome"
+  },
+  {
+   "time": "21.74",
+   "athlete": "Veronica Campbell-Brown",
+   "date": "21 August 2008",
+   "place": "Beijing"
+  },
+  {
+   "time": "21.74",
+   "athlete": "Shaunae Miller-Uibo",
+   "date": "29 August 2019",
+   "place": "Zürich"
+  },
+  {
+   "time": "21.75",
+   "athlete": "Juliet Cuthbert",
+   "date": "5 August 1992",
+   "place": "Barcelona"
+  },
+  {
+   "time": "21.77",
+   "athlete": "Inger Miller",
+   "date": "27 August 1999",
+   "place": "Seville"
+  },
+  {
+   "time": "21.77",
+   "athlete": "Tori Bowie",
+   "date": "27 May 2017",
+   "place": "Eugene"
+  },
+  {
+   "time": "21.77",
+   "athlete": "Abby Steiner",
+   "date": "26 June 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "21.78",
+   "athlete": "Christine Mboma",
+   "date": "9 September 2021",
+   "place": "Zürich"
+  },
+  {
+   "time": "21.79",
+   "athlete": "Shelly-Ann Fraser-Pryce",
+   "date": "27 June 2021",
+   "place": "Kingston"
+  }
+ ],
+ "400 m | Men": [
+  {
+   "time": "43.03",
+   "athlete": "Wayde van Niekerk",
+   "date": "14 August 2016",
+   "place": "Rio de Janeiro"
+  },
+  {
+   "time": "43.18",
+   "athlete": "Michael Johnson",
+   "date": "26 August 1999",
+   "place": "Seville"
+  },
+  {
+   "time": "43.29",
+   "athlete": "Butch Reynolds",
+   "date": "17 August 1988",
+   "place": "Zürich"
+  },
+  {
+   "time": "43.38",
+   "athlete": "Samuel Ogazi",
+   "date": "12 June 2026",
+   "place": "Eugene"
+  },
+  {
+   "time": "43.39",
+   "athlete": "Johnson #2",
+   "date": "9 August 1995",
+   "place": "Gothenburg"
+  },
+  {
+   "time": "43.39",
+   "athlete": "Collen Kebinatshipi",
+   "date": "12 September 2026",
+   "place": "Budapest"
+  },
+  {
+   "time": "43.40",
+   "athlete": "Quincy Hall",
+   "date": "7 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "43.40",
+   "athlete": "Kebinatshipi #2",
+   "date": "4 September 2026",
+   "place": "Brussels"
+  },
+  {
+   "time": "43.44",
+   "athlete": "Johnson #3",
+   "date": "19 June 1996",
+   "place": "Atlanta"
+  },
+  {
+   "time": "43.44",
+   "athlete": "Matthew Hudson-Smith",
+   "date": "7 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "43.44",
+   "athlete": "Kebinatshipi #3",
+   "date": "10 July 2026",
+   "place": "Monaco"
+  },
+  {
+   "time": "43.45",
+   "athlete": "Jeremy Wariner",
+   "date": "31 August 2007",
+   "place": "Osaka"
+  },
+  {
+   "time": "43.45",
+   "athlete": "Michael Norman",
+   "date": "20 April 2019",
+   "place": "Torrance"
+  },
+  {
+   "time": "43.48",
+   "athlete": "van Niekerk #2",
+   "date": "26 August 2015",
+   "place": "Beijing"
+  },
+  {
+   "time": "43.48",
+   "athlete": "Steven Gardiner",
+   "date": "4 October 2019",
+   "place": "Doha"
+  },
+  {
+   "time": "43.49",
+   "athlete": "Johnson #4",
+   "date": "29 July 1996",
+   "place": "Atlanta"
+  },
+  {
+   "time": "43.50",
+   "athlete": "Quincy Watts",
+   "date": "5 August 1992",
+   "place": "Barcelona"
+  },
+  {
+   "time": "43.50",
+   "athlete": "Wariner #2",
+   "date": "7 August 2007",
+   "place": "Stockholm"
+  },
+  {
+   "time": "43.53",
+   "athlete": "Kebinatshipi #4",
+   "date": "18 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "43.54",
+   "athlete": "Kebinatshipi #5",
+   "date": "28 June 2026",
+   "place": "Paris"
+  },
+  {
+   "time": "43.56",
+   "athlete": "Norman #2",
+   "date": "25 June 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "43.59",
+   "athlete": "Kebinatshipi #6",
+   "date": "23 August 2026",
+   "place": "Chorzów"
+  },
+  {
+   "time": "43.60",
+   "athlete": "Norman #3",
+   "date": "28 May 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "43.61",
+   "athlete": "Norman #4",
+   "date": "8 June 2018",
+   "place": "Eugene"
+  },
+  {
+   "time": "43.61",
+   "athlete": "Kebinatshipi #7",
+   "date": "16 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "43.64",
+   "athlete": "Fred Kerley",
+   "date": "27 July 2019",
+   "place": "Des Moines"
+  },
+  {
+   "time": "43.65",
+   "athlete": "LaShawn Merritt",
+   "date": "26 August 2015",
+   "place": "Beijing"
+  },
+  {
+   "time": "43.68",
+   "athlete": "Jereem Richards",
+   "date": "4 September 2026",
+   "place": "Brussels"
+  },
+  {
+   "time": "43.70",
+   "athlete": "Champion Allison",
+   "date": "25 June 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "43.72",
+   "athlete": "Isaac Makwala",
+   "date": "5 July 2015",
+   "place": "La Chaux-de-Fonds"
+  },
+  {
+   "time": "43.74",
+   "athlete": "Kirani James",
+   "date": "3 July 2014",
+   "place": "Lausanne"
+  },
+  {
+   "time": "43.74",
+   "athlete": "Muzala Samukonga",
+   "date": "7 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "43.76",
+   "athlete": "Zakithi Nene",
+   "date": "31 May 2025",
+   "place": "Nairobi"
+  },
+  {
+   "time": "43.78",
+   "athlete": "Jacory Patterson",
+   "date": "4 September 2026",
+   "place": "Brussels"
+  },
+  {
+   "time": "43.81",
+   "athlete": "Danny Everett",
+   "date": "26 June 1992",
+   "place": "New Orleans"
+  },
+  {
+   "time": "43.83",
+   "athlete": "Rai Benjamin",
+   "date": "23 August 2026",
+   "place": "Chorzów"
+  },
+  {
+   "time": "43.85",
+   "athlete": "Randolph Ross",
+   "date": "11 June 2021",
+   "place": "Eugene"
+  },
+  {
+   "time": "43.86",
+   "athlete": "Lee Evans",
+   "date": "18 October 1968",
+   "place": "Mexico City"
+  },
+  {
+   "time": "43.87",
+   "athlete": "Steve Lewis",
+   "date": "28 September 1988",
+   "place": "Seoul"
+  }
+ ],
+ "400 m | Women": [
+  {
+   "time": "47.60",
+   "athlete": "Marita Koch",
+   "date": "6 October 1985",
+   "place": "Canberra"
+  },
+  {
+   "time": "47.78",
+   "athlete": "Sydney McLaughlin-Levrone",
+   "date": "18 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "47.98",
+   "athlete": "Marileidy Paulino",
+   "date": "18 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "47.99",
+   "athlete": "Jarmila Kratochvílová",
+   "date": "10 August 1983",
+   "place": "Helsinki"
+  },
+  {
+   "time": "48.14",
+   "athlete": "Salwa Eid Naser",
+   "date": "3 October 2019",
+   "place": "Doha"
+  },
+  {
+   "time": "48.16",
+   "athlete": "Koch #2",
+   "date": "8 September 1982",
+   "place": "Athens"
+  },
+  {
+   "time": "48.16",
+   "athlete": "Koch #3",
+   "date": "16 August 1984",
+   "place": "Prague"
+  },
+  {
+   "time": "48.17",
+   "athlete": "Paulino #2",
+   "date": "9 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "48.19",
+   "athlete": "Naser #2",
+   "date": "18 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "48.22",
+   "athlete": "Koch #4",
+   "date": "28 August 1986",
+   "place": "Stuttgart"
+  },
+  {
+   "time": "48.25",
+   "athlete": "Marie-José Pérec",
+   "date": "29 July 1996",
+   "place": "Atlanta"
+  },
+  {
+   "time": "48.26",
+   "athlete": "Koch #5",
+   "date": "27 July 1984",
+   "place": "Dresden"
+  },
+  {
+   "time": "48.27",
+   "athlete": "Olga Bryzgina",
+   "date": "6 October 1985",
+   "place": "Canberra"
+  },
+  {
+   "time": "48.29",
+   "athlete": "McLaughlin-Levrone #2",
+   "date": "16 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "48.36",
+   "athlete": "Shaunae Miller-Uibo",
+   "date": "6 August 2021",
+   "place": "Tokyo"
+  },
+  {
+   "time": "48.37",
+   "athlete": "Miller-Uibo #2",
+   "date": "3 October 2019",
+   "place": "Doha"
+  },
+  {
+   "time": "48.45",
+   "athlete": "Kratochvílová #2",
+   "date": "23 July 1983",
+   "place": "Prague"
+  },
+  {
+   "time": "48.48",
+   "athlete": "Paulino #3",
+   "date": "28 June 2026",
+   "place": "Paris"
+  },
+  {
+   "time": "48.53",
+   "athlete": "Naser #3",
+   "date": "9 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "48.57",
+   "athlete": "Nickisha Pryce",
+   "date": "20 July 2024",
+   "place": "London"
+  },
+  {
+   "time": "48.59",
+   "athlete": "Taťána Kocembová",
+   "date": "10 August 1983",
+   "place": "Helsinki"
+  },
+  {
+   "time": "48.60",
+   "athlete": "Koch #6",
+   "date": "4 August 1979",
+   "place": "Turin"
+  },
+  {
+   "time": "48.60",
+   "athlete": "Bryzgina #2",
+   "date": "17 August 1985",
+   "place": "Moscow"
+  },
+  {
+   "time": "48.61",
+   "athlete": "Kratochvílová #3",
+   "date": "6 September 1981",
+   "place": "Rome"
+  },
+  {
+   "time": "48.63",
+   "athlete": "Cathy Freeman",
+   "date": "29 July 1996",
+   "place": "Atlanta"
+  },
+  {
+   "time": "48.70",
+   "athlete": "Sanya Richards-Ross",
+   "date": "16 September 2006",
+   "place": "Athens"
+  },
+  {
+   "time": "48.78",
+   "athlete": "Henriette Jæger",
+   "date": "18 September 2026",
+   "place": "London"
+  },
+  {
+   "time": "48.79",
+   "athlete": "Dejanea Oakley",
+   "date": "13 June 2026",
+   "place": "Eugene"
+  },
+  {
+   "time": "48.83",
+   "athlete": "Valerie Brisco-Hooks",
+   "date": "6 August 1984",
+   "place": "Los Angeles"
+  },
+  {
+   "time": "48.84",
+   "athlete": "Aaliyah Butler",
+   "date": "10 July 2026",
+   "place": "Monaco"
+  },
+  {
+   "time": "48.89",
+   "athlete": "Ana Guevara",
+   "date": "27 August 2003",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "48.90",
+   "athlete": "Natalia Kaczmarek",
+   "date": "20 July 2024",
+   "place": "London"
+  },
+  {
+   "time": "48.97",
+   "athlete": "Madison Whyte",
+   "date": "13 June 2026",
+   "place": "Eugene"
+  },
+  {
+   "time": "49.05",
+   "athlete": "Chandra Cheeseborough",
+   "date": "6 August 1984",
+   "place": "Los Angeles"
+  },
+  {
+   "time": "49.07",
+   "athlete": "Tonique Williams-Darling",
+   "date": "12 September 2004",
+   "place": "Berlin"
+  },
+  {
+   "time": "49.07",
+   "athlete": "Rhasidat Adeleke",
+   "date": "10 June 2024",
+   "place": "Rome"
+  },
+  {
+   "time": "49.10",
+   "athlete": "Falilat Ogunkoya",
+   "date": "29 July 1996",
+   "place": "Atlanta"
+  },
+  {
+   "time": "49.11",
+   "athlete": "Olga Nazarova",
+   "date": "25 September 1988",
+   "place": "Seoul"
+  },
+  {
+   "time": "49.13",
+   "athlete": "Britton Wilson",
+   "date": "13 May 2023",
+   "place": "Baton Rouge"
+  },
+  {
+   "time": "49.13",
+   "athlete": "Kaylyn Brown",
+   "date": "8 June 2024",
+   "place": "Eugene"
+  }
+ ],
+ "800 m | Men": [
+  {
+   "time": "1:40.91",
+   "athlete": "David Rudisha",
+   "date": "9 August 2012",
+   "place": "London"
+  },
+  {
+   "time": "1:41.01",
+   "athlete": "Rudisha #2",
+   "date": "29 August 2010",
+   "place": "Rieti"
+  },
+  {
+   "time": "1:41.09",
+   "athlete": "Rudisha #3",
+   "date": "22 August 2010",
+   "place": "Berlin"
+  },
+  {
+   "time": "1:41.11",
+   "athlete": "Wilson Kipketer",
+   "date": "24 August 1997",
+   "place": "Cologne"
+  },
+  {
+   "time": "1:41.11",
+   "athlete": "Emmanuel Wanyonyi",
+   "date": "22 August 2024",
+   "place": "Lausanne"
+  },
+  {
+   "time": "1:41.19",
+   "athlete": "Wanyonyi #2",
+   "date": "10 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "1:41.20",
+   "athlete": "Marco Arop",
+   "date": "10 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "1:41.24",
+   "athlete": "Kipketer #2",
+   "date": "13 August 1997",
+   "place": "Zürich"
+  },
+  {
+   "time": "1:41.33",
+   "athlete": "Rudisha #4",
+   "date": "10 September 2011",
+   "place": "Rieti"
+  },
+  {
+   "time": "1:41.44",
+   "athlete": "Wanyonyi #3",
+   "date": "11 July 2025",
+   "place": "Monaco"
+  },
+  {
+   "time": "1:41.46",
+   "athlete": "Djamel Sedjati",
+   "date": "12 July 2024",
+   "place": "Monaco"
+  },
+  {
+   "time": "1:41.50",
+   "athlete": "Sedjati #2",
+   "date": "10 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "1:41.51",
+   "athlete": "Rudisha #5",
+   "date": "10 July 2010",
+   "place": "Heusden-Zolder"
+  },
+  {
+   "time": "1:41.54",
+   "athlete": "Rudisha #6",
+   "date": "6 July 2012",
+   "place": "Paris"
+  },
+  {
+   "time": "1:41.56",
+   "athlete": "Sedjati #3",
+   "date": "7 July 2024",
+   "place": "Paris"
+  },
+  {
+   "time": "1:41.58",
+   "athlete": "Wanyonyi #4",
+   "date": "7 July 2024",
+   "place": "Paris"
+  },
+  {
+   "time": "1:41.61",
+   "athlete": "Gabriel Tual",
+   "date": "7 July 2024",
+   "place": "Paris"
+  },
+  {
+   "time": "1:41.67",
+   "athlete": "Bryce Hoppel",
+   "date": "10 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "1:41.70",
+   "athlete": "Wanyonyi #5",
+   "date": "15 June 2024",
+   "place": "Nairobi"
+  },
+  {
+   "time": "1:41.72",
+   "athlete": "Arop #2",
+   "date": "22 August 2024",
+   "place": "Lausanne"
+  },
+  {
+   "time": "1:41.73",
+   "athlete": "Sebastian Coe",
+   "date": "10 June 1981",
+   "place": "Florence"
+  },
+  {
+   "time": "1:41.73",
+   "athlete": "Kipketer #3",
+   "date": "7 July 1997",
+   "place": "Stockholm"
+  },
+  {
+   "time": "1:41.73",
+   "athlete": "Nijel Amos",
+   "date": "9 August 2012",
+   "place": "London"
+  },
+  {
+   "time": "1:41.74",
+   "athlete": "Rudisha #7",
+   "date": "9 June 2012",
+   "place": "New York City"
+  },
+  {
+   "time": "1:41.76",
+   "athlete": "Wanyonyi #6",
+   "date": "27 August 2026",
+   "place": "Zurich"
+  },
+  {
+   "time": "1:41.77",
+   "athlete": "Joaquim Cruz",
+   "date": "26 August 1984",
+   "place": "Cologne"
+  },
+  {
+   "time": "1:42.01",
+   "athlete": "Josh Hoey",
+   "date": "11 July 2025",
+   "place": "Monaco"
+  },
+  {
+   "time": "1:42.04",
+   "athlete": "Mohamed Attaoui",
+   "date": "12 July 2024",
+   "place": "Monaco"
+  },
+  {
+   "time": "1:42.05",
+   "athlete": "Emmanuel Korir",
+   "date": "22 July 2018",
+   "place": "London"
+  },
+  {
+   "time": "1:42.08",
+   "athlete": "Aaron Cheminingwa",
+   "date": "7 July 2024",
+   "place": "Paris"
+  },
+  {
+   "time": "1:42.08",
+   "athlete": "Wyclife Kinyamal",
+   "date": "7 July 2024",
+   "place": "Paris"
+  },
+  {
+   "time": "1:42.08",
+   "athlete": "Cooper Lutkenhaus",
+   "date": "10 June 2026",
+   "place": "Oslo"
+  },
+  {
+   "time": "1:42.15",
+   "athlete": "Cian McPhillips",
+   "date": "20 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "1:42.16",
+   "athlete": "Donavan Brazier",
+   "date": "3 August 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "1:42.19",
+   "athlete": "Brandon Miller",
+   "date": "18 July 2026",
+   "place": "London"
+  },
+  {
+   "time": "1:42.23",
+   "athlete": "Abubaker Kaki",
+   "date": "4 June 2010",
+   "place": "Oslo"
+  },
+  {
+   "time": "1:42.27",
+   "athlete": "Ben Pattison",
+   "date": "12 July 2024",
+   "place": "Monaco"
+  },
+  {
+   "time": "1:42.28",
+   "athlete": "Sammy Koskei",
+   "date": "26 August 1984",
+   "place": "Cologne"
+  },
+  {
+   "time": "1:42.29",
+   "athlete": "Max Burgin",
+   "date": "20 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "1:42.34",
+   "athlete": "Wilfred Bungei",
+   "date": "8 September 2002",
+   "place": "Rieti"
+  },
+  {
+   "time": "1:42.37",
+   "athlete": "Mohammed Aman",
+   "date": "6 September 2013",
+   "place": "Brussels"
+  }
+ ],
+ "800 m | Women": [
+  {
+   "time": "1:53.28",
+   "athlete": "Jarmila Kratochvílová",
+   "date": "26 July 1983",
+   "place": "Munich"
+  },
+  {
+   "time": "1:53.43",
+   "athlete": "Nadezhda Olizarenko",
+   "date": "27 July 1980",
+   "place": "Moscow"
+  },
+  {
+   "time": "1:53.70",
+   "athlete": "Audrey Werro",
+   "date": "27 August 2026",
+   "place": "Zurich"
+  },
+  {
+   "time": "1:53.80",
+   "athlete": "Werro #2",
+   "date": "28 June 2026",
+   "place": "Paris"
+  },
+  {
+   "time": "1:53.98",
+   "athlete": "Werro #3",
+   "date": "7 June 2026",
+   "place": "Stockholm"
+  },
+  {
+   "time": "1:54.01",
+   "athlete": "Pamela Jelimo",
+   "date": "29 August 2008",
+   "place": "Zurich"
+  },
+  {
+   "time": "1:54.25",
+   "athlete": "Caster Semenya",
+   "date": "30 June 2018",
+   "place": "Paris"
+  },
+  {
+   "time": "1:54.33",
+   "athlete": "Keely Hodgkinson",
+   "date": "7 June 2026",
+   "place": "Stockholm"
+  },
+  {
+   "time": "1:54.44",
+   "athlete": "Ana Fidelia Quirot",
+   "date": "9 September 1989",
+   "place": "Barcelona"
+  },
+  {
+   "time": "1:54.45",
+   "athlete": "Werro #4",
+   "date": "16 June 2026",
+   "place": "Ostrava"
+  },
+  {
+   "time": "1:54.60",
+   "athlete": "Semenya #2",
+   "date": "20 July 2018",
+   "place": "Monaco"
+  },
+  {
+   "time": "1:54.61",
+   "athlete": "Hodgkinson #2",
+   "date": "20 July 2024",
+   "place": "London"
+  },
+  {
+   "time": "1:54.62",
+   "athlete": "Lilian Odira",
+   "date": "21 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "1:54.68",
+   "athlete": "Kratochvílová #2",
+   "date": "9 August 1983",
+   "place": "Helsinki"
+  },
+  {
+   "time": "1:54.71",
+   "athlete": "Femke Broeders-Bol",
+   "date": "27 August 2026",
+   "place": "Zurich"
+  },
+  {
+   "time": "1:54.74",
+   "athlete": "Hodgkinson #3",
+   "date": "16 August 2025",
+   "place": "Chorzów"
+  },
+  {
+   "time": "1:54.75",
+   "athlete": "Werro #5",
+   "date": "5 September 2026",
+   "place": "Brussels"
+  },
+  {
+   "time": "1:54.77",
+   "athlete": "Semenya #3",
+   "date": "9 September 2018",
+   "place": "Ostrava"
+  },
+  {
+   "time": "1:54.81",
+   "athlete": "Olga Mineyeva",
+   "date": "27 July 1980",
+   "place": "Moscow"
+  },
+  {
+   "time": "1:54.81",
+   "athlete": "Werro #6",
+   "date": "14 August 2026",
+   "place": "Birmingham"
+  },
+  {
+   "time": "1:54.81",
+   "athlete": "Broeders-Bol #2",
+   "date": "5 September 2026",
+   "place": "Brussels"
+  },
+  {
+   "time": "1:54.82",
+   "athlete": "Quirot #2",
+   "date": "24 August 1997",
+   "place": "Cologne"
+  },
+  {
+   "time": "1:54.85",
+   "athlete": "Olizarenko #2",
+   "date": "12 June 1980",
+   "place": "Moscow"
+  },
+  {
+   "time": "1:54.87",
+   "athlete": "Jelimo #2",
+   "date": "18 August 2008",
+   "place": "Beijing"
+  },
+  {
+   "time": "1:54.90",
+   "athlete": "Georgia Hunter Bell",
+   "date": "21 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "1:54.94",
+   "athlete": "Tatyana Kazankina",
+   "date": "26 July 1976",
+   "place": "Montreal"
+  },
+  {
+   "time": "1:54.97",
+   "athlete": "Athing Mu",
+   "date": "17 September 2023",
+   "place": "Eugene"
+  },
+  {
+   "time": "1:55.05",
+   "athlete": "Doina Melinte",
+   "date": "1 August 1982",
+   "place": "Bucharest"
+  },
+  {
+   "time": "1:55.19",
+   "athlete": "Maria Mutola",
+   "date": "17 August 1994",
+   "place": "Zurich"
+  },
+  {
+   "time": "1:55.19",
+   "athlete": "Jolanda Čeplak",
+   "date": "20 July 2002",
+   "place": "Heusden-Zolder"
+  },
+  {
+   "time": "1:55.26",
+   "athlete": "Sigrun Wodars",
+   "date": "31 August 1987",
+   "place": "Rome"
+  },
+  {
+   "time": "1:55.32",
+   "athlete": "Christine Wachtel",
+   "date": "31 August 1987",
+   "place": "Rome"
+  },
+  {
+   "time": "1:55.42",
+   "athlete": "Nikolina Shtereva",
+   "date": "26 July 1976",
+   "place": "Montreal"
+  },
+  {
+   "time": "1:55.46",
+   "athlete": "Tatyana Providokhina",
+   "date": "27 July 1980",
+   "place": "Moscow"
+  },
+  {
+   "time": "1:55.47",
+   "athlete": "Francine Niyonsaba",
+   "date": "21 July 2017",
+   "place": "Monaco"
+  },
+  {
+   "time": "1:55.54",
+   "athlete": "Ellen van Langen",
+   "date": "3 August 1992",
+   "place": "Barcelona"
+  },
+  {
+   "time": "1:55.54",
+   "athlete": "Liu Dong",
+   "date": "9 September 1993",
+   "place": "Beijing"
+  },
+  {
+   "time": "1:55.56",
+   "athlete": "Lyubov Gurina",
+   "date": "31 August 1987",
+   "place": "Rome"
+  },
+  {
+   "time": "1:55.60",
+   "athlete": "Elfi Zinn",
+   "date": "26 July 1976",
+   "place": "Montreal"
+  }
+ ],
+ "1500 m | Men": [
+  {
+   "time": "3:26.00",
+   "athlete": "Hicham El Guerrouj",
+   "date": "14 July 1998",
+   "place": "Rome"
+  },
+  {
+   "time": "3:26.12",
+   "athlete": "El Guerrouj #2",
+   "date": "24 August 2001",
+   "place": "Brussels"
+  },
+  {
+   "time": "3:26.34",
+   "athlete": "Bernard Lagat",
+   "date": "24 August 2001",
+   "place": "Brussels"
+  },
+  {
+   "time": "3:26.45",
+   "athlete": "El Guerrouj #3",
+   "date": "12 August 1998",
+   "place": "Zürich"
+  },
+  {
+   "time": "3:26.69",
+   "athlete": "Asbel Kiprop",
+   "date": "17 July 2015",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:26.73",
+   "athlete": "Jakob Ingebrigtsen",
+   "date": "12 July 2024",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:26.89",
+   "athlete": "El Guerrouj #4",
+   "date": "16 August 2002",
+   "place": "Zürich"
+  },
+  {
+   "time": "3:26.96",
+   "athlete": "El Guerrouj #5",
+   "date": "8 September 2002",
+   "place": "Rieti"
+  },
+  {
+   "time": "3:27.14",
+   "athlete": "Ingebrigtsen #2",
+   "date": "16 July 2023",
+   "place": "Chorzów"
+  },
+  {
+   "time": "3:27.21",
+   "athlete": "El Guerrouj #6",
+   "date": "11 August 2000",
+   "place": "Zürich"
+  },
+  {
+   "time": "3:27.34",
+   "athlete": "El Guerrouj #7",
+   "date": "19 July 2002",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:27.37",
+   "athlete": "Noureddine Morceli",
+   "date": "12 July 1995",
+   "place": "Nice"
+  },
+  {
+   "time": "3:27.40",
+   "athlete": "Lagat #2",
+   "date": "6 August 2004",
+   "place": "Zürich"
+  },
+  {
+   "time": "3:27.49",
+   "athlete": "Azeddine Habz",
+   "date": "20 June 2025",
+   "place": "Paris"
+  },
+  {
+   "time": "3:27.52",
+   "athlete": "Morceli #2",
+   "date": "25 July 1995",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:27.62+",
+   "athlete": "Josh Kerr",
+   "date": "18 July 2026",
+   "place": "London"
+  },
+  {
+   "time": "3:27.64",
+   "athlete": "El Guerrouj #8",
+   "date": "6 August 2004",
+   "place": "Zürich"
+  },
+  {
+   "time": "3:27.64",
+   "athlete": "Silas Kiplagat",
+   "date": "18 July 2014",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:27.65",
+   "athlete": "El Guerrouj #9",
+   "date": "24 August 1999",
+   "place": "Seville"
+  },
+  {
+   "time": "3:27.65",
+   "athlete": "Cole Hocker",
+   "date": "6 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "3:27.72",
+   "athlete": "Kiprop #2",
+   "date": "19 July 2013",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:27.72",
+   "athlete": "Phanuel Koech",
+   "date": "20 June 2025",
+   "place": "Paris"
+  },
+  {
+   "time": "3:27.79",
+   "athlete": "Kerr #2",
+   "date": "6 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "3:27.80",
+   "athlete": "Yared Nuguse",
+   "date": "6 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "3:27.83",
+   "athlete": "Ingebrigtsen #3",
+   "date": "22 August 2024",
+   "place": "Lausanne"
+  },
+  {
+   "time": "3:28.00",
+   "athlete": "Cameron Myers",
+   "date": "28 June 2026",
+   "place": "Paris"
+  },
+  {
+   "time": "3:28.12",
+   "athlete": "Noah Ngeny",
+   "date": "11 August 2000",
+   "place": "Zürich"
+  },
+  {
+   "time": "3:28.28",
+   "athlete": "Timothy Cheruiyot",
+   "date": "9 July 2021",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:28.36",
+   "athlete": "George Mills",
+   "date": "20 June 2025",
+   "place": "Paris"
+  },
+  {
+   "time": "3:28.75",
+   "athlete": "Taoufik Makhloufi",
+   "date": "17 July 2015",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:28.76",
+   "athlete": "Mohamed Katir",
+   "date": "9 July 2021",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:28.79",
+   "athlete": "Abdalaati Iguider",
+   "date": "17 July 2015",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:28.80",
+   "athlete": "Elijah Manangoi",
+   "date": "21 July 2017",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:28.80",
+   "athlete": "Brian Komen",
+   "date": "12 July 2024",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:28.81",
+   "athlete": "Mo Farah",
+   "date": "19 July 2013",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:28.81",
+   "athlete": "Ronald Kwemoi",
+   "date": "18 July 2014",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:28.95",
+   "athlete": "Fermín Cacho",
+   "date": "13 August 1997",
+   "place": "Zürich"
+  },
+  {
+   "time": "3:28.98",
+   "athlete": "Mehdi Baala",
+   "date": "5 September 2003",
+   "place": "Brussels"
+  },
+  {
+   "time": "3:29.02",
+   "athlete": "Daniel Kipchirchir Komen",
+   "date": "14 July 2006",
+   "place": "Rome"
+  }
+ ],
+ "1500 m | Women": [
+  {
+   "time": "3:48.68",
+   "athlete": "Faith Kipyegon",
+   "date": "5 July 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:49.04",
+   "athlete": "Kipyegon #2",
+   "date": "7 July 2024",
+   "place": "Paris"
+  },
+  {
+   "time": "3:49.11",
+   "athlete": "Kipyegon #3",
+   "date": "2 June 2023",
+   "place": "Florence"
+  },
+  {
+   "time": "3:50.07",
+   "athlete": "Genzebe Dibaba",
+   "date": "17 July 2015",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:50.30",
+   "athlete": "Gudaf Tsegay",
+   "date": "20 April 2024",
+   "place": "Xiamen"
+  },
+  {
+   "time": "3:50.37",
+   "athlete": "Kipyegon #4",
+   "date": "10 August 2022",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:50.46",
+   "athlete": "Qu Yunxia",
+   "date": "11 September 1993",
+   "place": "Beijing"
+  },
+  {
+   "time": "3:50.62",
+   "athlete": "Tsegay #2",
+   "date": "16 August 2025",
+   "place": "Chorzów"
+  },
+  {
+   "time": "3:50.72",
+   "athlete": "Kipyegon #5",
+   "date": "16 September 2023",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:50.83",
+   "athlete": "Jessica Hull",
+   "date": "7 July 2024",
+   "place": "Paris"
+  },
+  {
+   "time": "3:50.98",
+   "athlete": "Jiang Bo",
+   "date": "18 October 1997",
+   "place": "Shanghai"
+  },
+  {
+   "time": "3:51.07",
+   "athlete": "Kipyegon #6",
+   "date": "9 July 2021",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:51.29",
+   "athlete": "Kipyegon #7",
+   "date": "10 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "3:51.34",
+   "athlete": "Lang Yinglai",
+   "date": "18 October 1997",
+   "place": "Shanghai"
+  },
+  {
+   "time": "3:51.41+",
+   "athlete": "Kipyegon #8",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "3:51.44",
+   "athlete": "Diribe Welteji",
+   "date": "5 July 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:51.92",
+   "athlete": "Wang Junxia",
+   "date": "11 September 1993",
+   "place": "Beijing"
+  },
+  {
+   "time": "3:51.95",
+   "athlete": "Sifan Hassan",
+   "date": "5 October 2019",
+   "place": "Doha"
+  },
+  {
+   "time": "3:52.15",
+   "athlete": "Kipyegon #9",
+   "date": "16 September 2025",
+   "place": "Tokyo"
+  },
+  {
+   "time": "3:52.47",
+   "athlete": "Tatyana Kazankina",
+   "date": "13 August 1980",
+   "place": "Zürich"
+  },
+  {
+   "time": "3:52.56",
+   "athlete": "Hull #2",
+   "date": "10 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "3:52.59",
+   "athlete": "Kipyegon #10",
+   "date": "28 May 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:52.61",
+   "athlete": "Georgia Bell",
+   "date": "10 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "3:52.67",
+   "athlete": "Hull #3",
+   "date": "5 July 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:52.75",
+   "athlete": "Welteji #2",
+   "date": "10 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "3:53.22",
+   "athlete": "Birke Haylom",
+   "date": "20 April 2024",
+   "place": "Xiamen"
+  },
+  {
+   "time": "3:53.37",
+   "athlete": "Laura Muir",
+   "date": "10 August 2024",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "3:53.91",
+   "athlete": "Yin Lili",
+   "date": "18 October 1997",
+   "place": "Shanghai"
+  },
+  {
+   "time": "3:53.96",
+   "athlete": "Paula Ivan",
+   "date": "1 October 1988",
+   "place": "Seoul"
+  },
+  {
+   "time": "3:53.97",
+   "athlete": "Lan Lixin",
+   "date": "18 October 1997",
+   "place": "Shanghai"
+  },
+  {
+   "time": "3:54.05",
+   "athlete": "Klaudia Kazimierska",
+   "date": "5 September 2026",
+   "place": "Brussels"
+  },
+  {
+   "time": "3:54.16",
+   "athlete": "Freweyni Hailu",
+   "date": "30 August 2024",
+   "place": "Rome"
+  },
+  {
+   "time": "3:54.23",
+   "athlete": "Olga Dvirna",
+   "date": "27 July 1982",
+   "place": "Kyiv"
+  },
+  {
+   "time": "3:54.52",
+   "athlete": "Zhang Ling",
+   "date": "18 October 1997",
+   "place": "Shanghai"
+  },
+  {
+   "time": "3:54.72",
+   "athlete": "Dorcus Ewoi",
+   "date": "5 September 2026",
+   "place": "Brussels"
+  },
+  {
+   "time": "3:54.73",
+   "athlete": "Beatrice Chebet",
+   "date": "16 August 2025",
+   "place": "Chorzów"
+  },
+  {
+   "time": "3:54.87",
+   "athlete": "Hirut Meshesha",
+   "date": "16 July 2023",
+   "place": "Chorzów"
+  },
+  {
+   "time": "3:54.99",
+   "athlete": "Shelby Houlihan",
+   "date": "5 October 2019",
+   "place": "Doha"
+  }
+ ],
+ "Mile | Men": [
+  {
+   "time": "3:42.66",
+   "athlete": "Josh Kerr",
+   "date": "18 July 2026",
+   "place": "London"
+  },
+  {
+   "time": "3:43.13",
+   "athlete": "Hicham El Guerrouj",
+   "date": "7 July 1999",
+   "place": "Rome"
+  },
+  {
+   "time": "3:43.40",
+   "athlete": "Noah Ngeny",
+   "date": "7 July 1999",
+   "place": "Rome"
+  },
+  {
+   "time": "3:43.73",
+   "athlete": "Jakob Ingebrigtsen",
+   "date": "16 September 2023",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:43.97",
+   "athlete": "Yared Nuguse",
+   "date": "16 September 2023",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:44.39",
+   "athlete": "Noureddine Morceli",
+   "date": "5 September 1993",
+   "place": "Rieti"
+  },
+  {
+   "time": "3:44.60",
+   "athlete": "El Guerrouj #2",
+   "date": "16 July 1998",
+   "place": "Nice"
+  },
+  {
+   "time": "3:44.90",
+   "athlete": "El Guerrouj #3",
+   "date": "4 July 1997",
+   "place": "Oslo"
+  },
+  {
+   "time": "3:44.95",
+   "athlete": "El Guerrouj #4",
+   "date": "29 June 2001",
+   "place": "Rome"
+  },
+  {
+   "time": "3:45.19",
+   "athlete": "Morceli #2",
+   "date": "16 August 1995",
+   "place": "Zürich"
+  },
+  {
+   "time": "3:45.34",
+   "athlete": "Kerr #2",
+   "date": "25 May 2024",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:45.60",
+   "athlete": "Ingebrigtsen #2",
+   "date": "25 May 2024",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:45.64",
+   "athlete": "El Guerrouj #5",
+   "date": "26 August 1997",
+   "place": "Berlin"
+  },
+  {
+   "time": "3:45.69",
+   "athlete": "Nuguse #2",
+   "date": "18 July 2026",
+   "place": "London"
+  },
+  {
+   "time": "3:45.94",
+   "athlete": "Niels Laros",
+   "date": "5 July 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:45.95",
+   "athlete": "Nuguse #3",
+   "date": "5 July 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:45.96",
+   "athlete": "El Guerrouj #6",
+   "date": "5 August 2000",
+   "place": "London"
+  },
+  {
+   "time": "3:46.06",
+   "athlete": "Cameron Myers",
+   "date": "4 July 2026",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:46.22",
+   "athlete": "Nuguse #4",
+   "date": "25 May 2024",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:46.24",
+   "athlete": "El Guerrouj #7",
+   "date": "28 July 2000",
+   "place": "Oslo"
+  },
+  {
+   "time": "3:46.32",
+   "athlete": "Steve Cram",
+   "date": "27 July 1985",
+   "place": "Oslo"
+  },
+  {
+   "time": "3:46.38",
+   "athlete": "Daniel Komen",
+   "date": "26 August 1997",
+   "place": "Berlin"
+  },
+  {
+   "time": "3:46.46",
+   "athlete": "Ingebrigtsen #3",
+   "date": "16 June 2022",
+   "place": "Oslo"
+  },
+  {
+   "time": "3:46.61",
+   "athlete": "Nuguse #5",
+   "date": "4 July 2026",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:46.65",
+   "athlete": "Azeddine Habz",
+   "date": "5 July 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:46.70",
+   "athlete": "Vénuste Niyongabo",
+   "date": "26 August 1997",
+   "place": "Berlin"
+  },
+  {
+   "time": "3:46.73",
+   "athlete": "Jake Heyward",
+   "date": "18 July 2026",
+   "place": "London"
+  },
+  {
+   "time": "3:46.76",
+   "athlete": "Saïd Aouita",
+   "date": "2 July 1987",
+   "place": "Helsinki"
+  },
+  {
+   "time": "3:46.82",
+   "athlete": "Robert Farken",
+   "date": "18 July 2026",
+   "place": "London"
+  },
+  {
+   "time": "3:46.91",
+   "athlete": "Alan Webb",
+   "date": "21 July 2007",
+   "place": "Brasschaat"
+  },
+  {
+   "time": "3:46.97",
+   "athlete": "Ethan Strand",
+   "date": "4 July 2026",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:47.28",
+   "athlete": "Bernard Lagat",
+   "date": "29 June 2001",
+   "place": "Rome"
+  },
+  {
+   "time": "3:47.32",
+   "athlete": "Ayanleh Souleiman",
+   "date": "31 May 2014",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:47.33",
+   "athlete": "Sebastian Coe",
+   "date": "28 August 1981",
+   "place": "Brussels"
+  },
+  {
+   "time": "3:47.38",
+   "athlete": "Hobbs Kessler",
+   "date": "4 July 2026",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:47.39",
+   "athlete": "Timothy Cheruiyot",
+   "date": "4 July 2026",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:47.43",
+   "athlete": "Cole Hocker",
+   "date": "5 July 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:47.46",
+   "athlete": "Reynold Cheruiyot",
+   "date": "5 July 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "3:47.48",
+   "athlete": "Oliver Hoare",
+   "date": "16 June 2022",
+   "place": "Oslo"
+  }
+ ],
+ "Mile | Women": [
+  {
+   "time": "4:07.64",
+   "athlete": "Faith Kipyegon",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "4:11.88",
+   "athlete": "Gudaf Tsegay",
+   "date": "19 July 2025",
+   "place": "London"
+  },
+  {
+   "time": "4:12.33",
+   "athlete": "Sifan Hassan",
+   "date": "12 July 2019",
+   "place": "Monaco"
+  },
+  {
+   "time": "4:12.56",
+   "athlete": "Svetlana Masterkova",
+   "date": "14 August 1996",
+   "place": "Zürich"
+  },
+  {
+   "time": "4:13.68",
+   "athlete": "Jessica Hull",
+   "date": "19 July 2025",
+   "place": "London"
+  },
+  {
+   "time": "4:14.30",
+   "athlete": "Genzebe Dibaba",
+   "date": "6 September 2016",
+   "place": "Rovereto"
+  },
+  {
+   "time": "4:14.58",
+   "athlete": "Ciara Mageean",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "4:14.71",
+   "athlete": "Hassan #2",
+   "date": "22 July 2018",
+   "place": "London"
+  },
+  {
+   "time": "4:14.74",
+   "athlete": "Hassan #3",
+   "date": "3 September 2021",
+   "place": "Brussels"
+  },
+  {
+   "time": "4:14.79",
+   "athlete": "Freweyni Hailu",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "4:15.24",
+   "athlete": "Laura Muir",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "4:15.34",
+   "athlete": "Hull #2",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "4:15.61",
+   "athlete": "Paula Ivan",
+   "date": "10 July 1989",
+   "place": "Nice"
+  },
+  {
+   "time": "4:15.8h",
+   "athlete": "Natalya Artyomova",
+   "date": "5 August 1984",
+   "place": "Leningrad"
+  },
+  {
+   "time": "4:16.05",
+   "athlete": "Dibaba #2",
+   "date": "6 July 2017",
+   "place": "Lausanne"
+  },
+  {
+   "time": "4:16.14",
+   "athlete": "Tsegay #2",
+   "date": "22 July 2018",
+   "place": "London"
+  },
+  {
+   "time": "4:16.15",
+   "athlete": "Hellen Obiri",
+   "date": "22 July 2018",
+   "place": "London"
+  },
+  {
+   "time": "4:16.26",
+   "athlete": "Sarah Healy",
+   "date": "19 July 2025",
+   "place": "London"
+  },
+  {
+   "time": "4:16.32",
+   "athlete": "Sinclaire Johnson",
+   "date": "19 July 2025",
+   "place": "London"
+  },
+  {
+   "time": "4:16.35",
+   "athlete": "Nikki Hiltz",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "4:16.38",
+   "athlete": "Melissa Courtney-Bryant",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "4:16.47",
+   "athlete": "Elise Cranny",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "4:16.56",
+   "athlete": "Obiri #2",
+   "date": "9 July 2017",
+   "place": "London"
+  },
+  {
+   "time": "4:16.71",
+   "athlete": "Mary Slaney",
+   "date": "21 August 1985",
+   "place": "Zürich"
+  },
+  {
+   "time": "4:16.71",
+   "athlete": "Kipyegon #2",
+   "date": "11 September 2015",
+   "place": "Brussels"
+  },
+  {
+   "time": "4:17.13",
+   "athlete": "Birke Haylom",
+   "date": "15 June 2023",
+   "place": "Oslo"
+  },
+  {
+   "time": "4:17.16",
+   "athlete": "Marta Zenoni",
+   "date": "19 July 2025",
+   "place": "London"
+  },
+  {
+   "time": "4:17.25",
+   "athlete": "Sonia O'Sullivan",
+   "date": "22 July 1994",
+   "place": "Oslo"
+  },
+  {
+   "time": "4:17.30",
+   "athlete": "Jenny Simpson",
+   "date": "22 July 2018",
+   "place": "London"
+  },
+  {
+   "time": "4:17.33",
+   "athlete": "Maricica Puica",
+   "date": "21 August 1985",
+   "place": "Zürich"
+  },
+  {
+   "time": "4:17.57",
+   "athlete": "Zola Budd",
+   "date": "21 August 1985",
+   "place": "Zürich"
+  },
+  {
+   "time": "4:17.60",
+   "athlete": "Laura Weightman",
+   "date": "12 July 2019",
+   "place": "Monaco"
+  }
+ ],
+ "5000 m | Men": [
+  {
+   "time": "12:35.36",
+   "athlete": "Joshua Cheptegei",
+   "date": "14 August 2020",
+   "place": "Monaco"
+  },
+  {
+   "time": "12:36.73",
+   "athlete": "Hagos Gebrhiwet",
+   "date": "30 May 2024",
+   "place": "Oslo"
+  },
+  {
+   "time": "12:37.35",
+   "athlete": "Kenenisa Bekele",
+   "date": "31 May 2004",
+   "place": "Hengelo"
+  },
+  {
+   "time": "12:38.95",
+   "athlete": "Yomif Kejelcha",
+   "date": "30 May 2024",
+   "place": "Oslo"
+  },
+  {
+   "time": "12:39.36",
+   "athlete": "Haile Gebrselassie",
+   "date": "13 June 1998",
+   "place": "Helsinki"
+  },
+  {
+   "time": "12:39.74",
+   "athlete": "Daniel Komen",
+   "date": "22 August 1997",
+   "place": "Brussels"
+  },
+  {
+   "time": "12:40.18",
+   "athlete": "K. Bekele #2",
+   "date": "1 July 2005",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "12:40.45",
+   "athlete": "Berihu Aregawi",
+   "date": "30 June 2023",
+   "place": "Lausanne"
+  },
+  {
+   "time": "12:40.96",
+   "athlete": "Jacob Kiplimo",
+   "date": "30 May 2024",
+   "place": "Oslo"
+  },
+  {
+   "time": "12:41.61",
+   "athlete": "Cheptegei #2",
+   "date": "30 June 2023",
+   "place": "Lausanne"
+  },
+  {
+   "time": "12:41.73",
+   "athlete": "Kejelcha #2",
+   "date": "15 June 2023",
+   "place": "Oslo"
+  },
+  {
+   "time": "12:41.73",
+   "athlete": "Kiplimo #2",
+   "date": "15 June 2023",
+   "place": "Oslo"
+  },
+  {
+   "time": "12:41.86",
+   "athlete": "Gebrselassie #2",
+   "date": "13 August 1997",
+   "place": "Zürich"
+  },
+  {
+   "time": "12:42.18",
+   "athlete": "Gebrhiwet #2",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "12:42.58",
+   "athlete": "Aregawi #2",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "12:42.70",
+   "athlete": "Telahun Haile Bekele",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "12:43.02",
+   "athlete": "Selemon Barega",
+   "date": "31 August 2018",
+   "place": "Brussels"
+  },
+  {
+   "time": "12:43.66",
+   "athlete": "Aregawi #3",
+   "date": "13 September 2024",
+   "place": "Brussels"
+  },
+  {
+   "time": "12:44.25",
+   "athlete": "Gebrhiwet #3",
+   "date": "13 September 2024",
+   "place": "Brussels"
+  },
+  {
+   "time": "12:44.27",
+   "athlete": "Andreas Almgren",
+   "date": "15 June 2025",
+   "place": "Stockholm"
+  },
+  {
+   "time": "12:44.39",
+   "athlete": "Gebrselassie #3",
+   "date": "16 August 1995",
+   "place": "Zürich"
+  },
+  {
+   "time": "12:44.90",
+   "athlete": "Komen #2",
+   "date": "13 August 1997",
+   "place": "Zürich"
+  },
+  {
+   "time": "12:45.01",
+   "athlete": "Mohamed Katir",
+   "date": "21 July 2023",
+   "place": "Monaco"
+  },
+  {
+   "time": "12:45.09",
+   "athlete": "Komen #3",
+   "date": "14 August 1996",
+   "place": "Zürich"
+  },
+  {
+   "time": "12:45.27",
+   "athlete": "Nico Young",
+   "date": "12 June 2025",
+   "place": "Oslo"
+  },
+  {
+   "time": "12:45.70",
+   "athlete": "Birhanu Balew",
+   "date": "5 September 2026",
+   "place": "Brussels"
+  },
+  {
+   "time": "12:45.71",
+   "athlete": "Jacob Krop",
+   "date": "2 September 2022",
+   "place": "Brussels"
+  },
+  {
+   "time": "12:45.93",
+   "athlete": "Biniam Mehary",
+   "date": "12 June 2025",
+   "place": "Oslo"
+  },
+  {
+   "time": "12:46.33",
+   "athlete": "Nicholas Kimeli",
+   "date": "9 June 2022",
+   "place": "Rome"
+  },
+  {
+   "time": "12:46.41",
+   "athlete": "Kuma Girma",
+   "date": "12 June 2025",
+   "place": "Oslo"
+  },
+  {
+   "time": "12:46.53",
+   "athlete": "Eliud Kipchoge",
+   "date": "2 July 2004",
+   "place": "Rome"
+  },
+  {
+   "time": "12:46.59",
+   "athlete": "George Mills",
+   "date": "12 June 2025",
+   "place": "Oslo"
+  },
+  {
+   "time": "12:46.73",
+   "athlete": "Egide Ntakarutimana",
+   "date": "5 September 2026",
+   "place": "Brussels"
+  },
+  {
+   "time": "12:46.81",
+   "athlete": "Dejen Gebremeskel",
+   "date": "6 July 2012",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "12:46.96",
+   "athlete": "Grant Fisher",
+   "date": "2 September 2022",
+   "place": "Brussels"
+  },
+  {
+   "time": "12:47.04",
+   "athlete": "Sileshi Sihine",
+   "date": "2 July 2004",
+   "place": "Rome"
+  },
+  {
+   "time": "12:47.20",
+   "athlete": "Mohammed Ahmed",
+   "date": "10 July 2020",
+   "place": "Portland"
+  }
+ ],
+ "5000 m | Women": [
+  {
+   "time": "13:58.06",
+   "athlete": "Beatrice Chebet",
+   "date": "5 July 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "14:00.21",
+   "athlete": "Gudaf Tsegay",
+   "date": "17 September 2023",
+   "place": "Eugene"
+  },
+  {
+   "time": "14:01.29",
+   "athlete": "Agnes Jebet Ngetich",
+   "date": "5 July 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "14:03.69",
+   "athlete": "Chebet #2",
+   "date": "6 June 2025",
+   "place": "Rome"
+  },
+  {
+   "time": "14:04.41",
+   "athlete": "Tsegay #2",
+   "date": "5 July 2025",
+   "place": "Eugene"
+  },
+  {
+   "time": "14:05.20",
+   "athlete": "Faith Kipyegon",
+   "date": "9 June 2023",
+   "place": "Paris"
+  },
+  {
+   "time": "14:05.92",
+   "athlete": "Chebet #3",
+   "date": "17 September 2023",
+   "place": "Eugene"
+  },
+  {
+   "time": "14:06.62",
+   "athlete": "Letesenbet Gidey",
+   "date": "7 October 2020",
+   "place": "Valencia"
+  },
+  {
+   "time": "14:07.94",
+   "athlete": "Gidey #2",
+   "date": "9 June 2023",
+   "place": "Paris"
+  },
+  {
+   "time": "14:08.79",
+   "athlete": "Gidey #3",
+   "date": "3 September 2023",
+   "place": "Berlin"
+  },
+  {
+   "time": "14:09.52",
+   "athlete": "Chebet #4",
+   "date": "5 September 2024",
+   "place": "Zurich"
+  },
+  {
+   "time": "14:09.82",
+   "athlete": "Chebet #5",
+   "date": "14 September 2024",
+   "place": "Brussels"
+  },
+  {
+   "time": "14:11.15",
+   "athlete": "Tirunesh Dibaba",
+   "date": "6 June 2008",
+   "place": "Oslo"
+  },
+  {
+   "time": "14:12.29",
+   "athlete": "Tsegay #3",
+   "date": "23 July 2023",
+   "place": "London"
+  },
+  {
+   "time": "14:12.59",
+   "athlete": "Almaz Ayana",
+   "date": "2 June 2016",
+   "place": "Rome"
+  },
+  {
+   "time": "14:12.88",
+   "athlete": "Meseret Defar",
+   "date": "22 July 2008",
+   "place": "Stockholm"
+  },
+  {
+   "time": "14:12.92",
+   "athlete": "Chebet #6",
+   "date": "23 July 2023",
+   "place": "London"
+  },
+  {
+   "time": "14:12.98",
+   "athlete": "Ejgayehu Taye",
+   "date": "27 May 2022",
+   "place": "Eugene"
+  },
+  {
+   "time": "14:13.31",
+   "athlete": "Taye #2",
+   "date": "9 June 2023",
+   "place": "Paris"
+  },
+  {
+   "time": "14:13.32",
+   "athlete": "Tsegay #4",
+   "date": "8 June 2021",
+   "place": "Hengelo"
+  },
+  {
+   "time": "14:13.42",
+   "athlete": "Sifan Hassan",
+   "date": "23 July 2023",
+   "place": "London"
+  },
+  {
+   "time": "14:14.09",
+   "athlete": "Taye #3",
+   "date": "8 June 2021",
+   "place": "Hengelo"
+  },
+  {
+   "time": "14:14.32",
+   "athlete": "Ayana #2",
+   "date": "17 May 2015",
+   "place": "Shanghai"
+  },
+  {
+   "time": "14:15.24",
+   "athlete": "Senbere Teferi",
+   "date": "8 June 2021",
+   "place": "Hengelo"
+  },
+  {
+   "time": "14:15.41",
+   "athlete": "Genzebe Dibaba",
+   "date": "4 July 2015",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "14:16.54",
+   "athlete": "Medina Eisa",
+   "date": "23 July 2023",
+   "place": "London"
+  },
+  {
+   "time": "14:18.37",
+   "athlete": "Hellen Obiri",
+   "date": "8 June 2017",
+   "place": "Rome"
+  },
+  {
+   "time": "14:18.41",
+   "athlete": "Likina Amebaw",
+   "date": "4 June 2026",
+   "place": "Rome"
+  },
+  {
+   "time": "14:18.54",
+   "athlete": "Aleshign Baweke",
+   "date": "4 June 2026",
+   "place": "Rome"
+  },
+  {
+   "time": "14:18.76",
+   "athlete": "Tsigie Gebreselama",
+   "date": "25 May 2024",
+   "place": "Eugene"
+  },
+  {
+   "time": "14:18.94",
+   "athlete": "Freweyni Hailu",
+   "date": "4 June 2026",
+   "place": "Rome"
+  },
+  {
+   "time": "14:19.45",
+   "athlete": "Alicia Monson",
+   "date": "23 July 2023",
+   "place": "London"
+  },
+  {
+   "time": "14:20.68",
+   "athlete": "Agnes Tirop",
+   "date": "21 July 2019",
+   "place": "London"
+  },
+  {
+   "time": "14:20.87",
+   "athlete": "Vivian Cheruiyot",
+   "date": "29 July 2011",
+   "place": "Stockholm"
+  },
+  {
+   "time": "14:22.37",
+   "athlete": "Senayet Getachew",
+   "date": "4 June 2026",
+   "place": "Rome"
+  },
+  {
+   "time": "14:22.56",
+   "athlete": "Hirut Meshesha",
+   "date": "4 June 2026",
+   "place": "Rome"
+  },
+  {
+   "time": "14:22.76",
+   "athlete": "Aynadis Mebratu",
+   "date": "25 May 2024",
+   "place": "Eugene"
+  },
+  {
+   "time": "14:23.05",
+   "athlete": "Lilian Kasait Rengeruk",
+   "date": "9 June 2023",
+   "place": "Paris"
+  }
+ ],
+ "10,000 m | Men": [
+  {
+   "time": "26:11.00",
+   "athlete": "Joshua Cheptegei",
+   "date": "7 October 2020",
+   "place": "Valencia"
+  },
+  {
+   "time": "26:17.53",
+   "athlete": "Kenenisa Bekele",
+   "date": "26 August 2005",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:20.31",
+   "athlete": "Bekele #2",
+   "date": "8 June 2004",
+   "place": "Ostrava"
+  },
+  {
+   "time": "26:22.75",
+   "athlete": "Haile Gebrselassie",
+   "date": "1 June 1998",
+   "place": "Hengelo"
+  },
+  {
+   "time": "26:25.97",
+   "athlete": "Bekele #3",
+   "date": "8 June 2008",
+   "place": "Eugene"
+  },
+  {
+   "time": "26:27.85",
+   "athlete": "Paul Tergat",
+   "date": "22 August 1997",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:28.72",
+   "athlete": "Bekele #4",
+   "date": "29 May 2005",
+   "place": "Hengelo"
+  },
+  {
+   "time": "26:29.22",
+   "athlete": "Gebrselassie #2",
+   "date": "5 September 2003",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:30.03",
+   "athlete": "Nicholas Kemboi",
+   "date": "5 September 2003",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:30.74",
+   "athlete": "Abebe Dinkesa",
+   "date": "29 May 2005",
+   "place": "Hengelo"
+  },
+  {
+   "time": "26:31.01",
+   "athlete": "Yomif Kejelcha",
+   "date": "14 June 2024",
+   "place": "Nerja"
+  },
+  {
+   "time": "26:31.13",
+   "athlete": "Berihu Aregawi",
+   "date": "14 June 2024",
+   "place": "Nerja"
+  },
+  {
+   "time": "26:31.32",
+   "athlete": "Gebrselassie #3",
+   "date": "4 July 1997",
+   "place": "Oslo"
+  },
+  {
+   "time": "26:33.84",
+   "athlete": "Grant Fisher",
+   "date": "6 March 2022",
+   "place": "San Juan Capistrano"
+  },
+  {
+   "time": "26:33.93",
+   "athlete": "Jacob Kiplimo",
+   "date": "19 May 2021",
+   "place": "Ostrava"
+  },
+  {
+   "time": "26:34.14",
+   "athlete": "Mohammed Ahmed",
+   "date": "6 March 2022",
+   "place": "San Juan Capistrano"
+  },
+  {
+   "time": "26:34.93",
+   "athlete": "Selemon Barega",
+   "date": "14 June 2024",
+   "place": "Nerja"
+  },
+  {
+   "time": "26:35.63",
+   "athlete": "Micah Kogo",
+   "date": "25 August 2006",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:36.26",
+   "athlete": "Paul Koech",
+   "date": "22 August 1997",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:37.25",
+   "athlete": "Zersenay Tadese",
+   "date": "25 August 2006",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:37.93",
+   "athlete": "Biniam Mehary",
+   "date": "14 June 2024",
+   "place": "Nerja"
+  },
+  {
+   "time": "26:38.08",
+   "athlete": "Salah Hissou",
+   "date": "23 August 1996",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:38.76",
+   "athlete": "Ahmad Abdullah Hassan",
+   "date": "5 September 2003",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:39.69",
+   "athlete": "Sileshi Sihine",
+   "date": "31 May 2004",
+   "place": "Hengelo"
+  },
+  {
+   "time": "26:39.77",
+   "athlete": "Boniface Toroitich Kiprop",
+   "date": "26 August 2005",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:41.75",
+   "athlete": "Samuel Wanjiru",
+   "date": "26 August 2005",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:42.65",
+   "athlete": "Gemechu Dida",
+   "date": "14 June 2024",
+   "place": "Nerja"
+  },
+  {
+   "time": "26:43.98",
+   "athlete": "Lucas Rotich",
+   "date": "7 September 2011",
+   "place": "Brussels"
+  },
+  {
+   "time": "26:44.36",
+   "athlete": "Galen Rupp",
+   "date": "30 May 2014",
+   "place": "Eugene"
+  },
+  {
+   "time": "26:45.91",
+   "athlete": "Tadese Worku",
+   "date": "5 May 2022",
+   "place": "Hengelo"
+  }
+ ],
+ "10,000 m | Women": [
+  {
+   "time": "28:54.14",
+   "athlete": "Beatrice Chebet",
+   "date": "25 May 2024",
+   "place": "Eugene"
+  },
+  {
+   "time": "29:01.03",
+   "athlete": "Letesenbet Gidey",
+   "date": "8 June 2021",
+   "place": "Hengelo"
+  },
+  {
+   "time": "29:05.92",
+   "athlete": "Gudaf Tsegay",
+   "date": "25 May 2024",
+   "place": "Eugene"
+  },
+  {
+   "time": "29:06.82",
+   "athlete": "Sifan Hassan",
+   "date": "6 June 2021",
+   "place": "Hengelo"
+  },
+  {
+   "time": "29:17.45",
+   "athlete": "Almaz Ayana",
+   "date": "12 August 2016",
+   "place": "Rio de Janeiro"
+  },
+  {
+   "time": "29:26.89",
+   "athlete": "Lilian Rengeruk",
+   "date": "25 May 2024",
+   "place": "Eugene"
+  },
+  {
+   "time": "29:27.59",
+   "athlete": "Margaret Kipkemboi",
+   "date": "25 May 2024",
+   "place": "Eugene"
+  },
+  {
+   "time": "29:29.73",
+   "athlete": "Tsegay #2",
+   "date": "23 June 2023",
+   "place": "Nerja"
+  },
+  {
+   "time": "29:31.78",
+   "athlete": "Wang Junxia",
+   "date": "8 September 1993",
+   "place": "Beijing"
+  },
+  {
+   "time": "29:32.53",
+   "athlete": "Vivian Cheruiyot",
+   "date": "12 August 2016",
+   "place": "Rio de Janeiro"
+  },
+  {
+   "time": "29:36.67",
+   "athlete": "Hassan #2",
+   "date": "10 October 2020",
+   "place": "Hengelo"
+  },
+  {
+   "time": "29:37.80",
+   "athlete": "Hassan #3",
+   "date": "3 June 2023",
+   "place": "Hengelo"
+  },
+  {
+   "time": "29:39.42",
+   "athlete": "Tsegay #3",
+   "date": "8 May 2021",
+   "place": "Maia"
+  },
+  {
+   "time": "29:42.56",
+   "athlete": "Tirunesh Dibaba",
+   "date": "12 August 2016",
+   "place": "Rio de Janeiro"
+  },
+  {
+   "time": "29:47.42",
+   "athlete": "Grace Nawowuna",
+   "date": "3 June 2023",
+   "place": "Hengelo"
+  },
+  {
+   "time": "29:47.71",
+   "athlete": "Fotyen Tesfay",
+   "date": "14 June 2024",
+   "place": "Nerja"
+  },
+  {
+   "time": "29:48.34",
+   "athlete": "Tsigie Gebreselama",
+   "date": "16 March 2024",
+   "place": "San Juan Capistrano"
+  },
+  {
+   "time": "29:49.33",
+   "athlete": "Gebreselama #2",
+   "date": "14 June 2024",
+   "place": "Nerja"
+  },
+  {
+   "time": "29:50.52",
+   "athlete": "Ejgayehu Taye",
+   "date": "14 June 2024",
+   "place": "Nerja"
+  },
+  {
+   "time": "29:50.77",
+   "athlete": "Kalkidan Gezahegne",
+   "date": "8 May 2021",
+   "place": "Maia"
+  },
+  {
+   "time": "29:53.51",
+   "athlete": "Alice Aprot Nawowuna",
+   "date": "12 August 2016",
+   "place": "Rio de Janeiro"
+  },
+  {
+   "time": "29:53.80",
+   "athlete": "Meselech Melkamu",
+   "date": "14 June 2009",
+   "place": "Utrecht"
+  },
+  {
+   "time": "29:54.66",
+   "athlete": "Dibaba #2",
+   "date": "15 August 2008",
+   "place": "Beijing"
+  },
+  {
+   "time": "29:55.32",
+   "athlete": "Hassan #4",
+   "date": "7 August 2021",
+   "place": "Tokyo"
+  },
+  {
+   "time": "29:56.18",
+   "athlete": "Gezahegne #2",
+   "date": "7 August 2021",
+   "place": "Tokyo"
+  },
+  {
+   "time": "29:59.03",
+   "athlete": "Mizan Alem",
+   "date": "20 May 2023",
+   "place": "London"
+  },
+  {
+   "time": "29:59.15",
+   "athlete": "Lemlem Hailu",
+   "date": "23 June 2023",
+   "place": "Nerja"
+  },
+  {
+   "time": "29:59.20",
+   "athlete": "Meseret Defar",
+   "date": "11 July 2009",
+   "place": "Birmingham"
+  },
+  {
+   "time": "30:00.86",
+   "athlete": "Eilish McColgan",
+   "date": "4 March 2023",
+   "place": "San Juan Capistrano"
+  },
+  {
+   "time": "30:01.09",
+   "athlete": "Paula Radcliffe",
+   "date": "6 August 2002",
+   "place": "Munich"
+  },
+  {
+   "time": "30:03.82",
+   "athlete": "Alicia Monson",
+   "date": "4 March 2023",
+   "place": "San Juan Capistrano"
+  },
+  {
+   "time": "30:04.18",
+   "athlete": "Berhane Adere",
+   "date": "23 August 2003",
+   "place": "Saint-Denis"
+  },
+  {
+   "time": "30:04.97",
+   "athlete": "Janeth Chepngetich",
+   "date": "25 May 2024",
+   "place": "Eugene"
+  }
+ ],
+ "Half marathon | Men": [
+  {
+   "time": "56:42",
+   "athlete": "Jacob Kiplimo (UGA)",
+   "date": "16 February 2025",
+   "place": "Barcelona"
+  },
+  {
+   "time": "56:51",
+   "athlete": "Yomif Kejelcha (ETH)",
+   "date": "23 August 2026",
+   "place": "Buenos Aires"
+  },
+  {
+   "time": "57:32",
+   "athlete": "Kibiwott Kandie (KEN)",
+   "date": "6 December 2020",
+   "place": "Valencia"
+  },
+  {
+   "time": "57:41",
+   "athlete": "Hagos Gebrhiwet (ETH)",
+   "date": "22 October 2023",
+   "place": "Valencia"
+  },
+  {
+   "time": "57:50",
+   "athlete": "Selemon Barega (ETH)",
+   "date": "22 October 2023",
+   "place": "Valencia"
+  },
+  {
+   "time": "57:59",
+   "athlete": "Alexander Mutiso (KEN)",
+   "date": "6 December 2020",
+   "place": "Valencia"
+  },
+  {
+   "time": "58:01",
+   "athlete": "Geoffrey Kamworor (KEN)",
+   "date": "15 September 2019",
+   "place": "Copenhagen"
+  },
+  {
+   "time": "58:02",
+   "athlete": "Sabastian Sawe (KEN)",
+   "date": "6 March 2022",
+   "place": "Rome–Ostia"
+  },
+  {
+   "time": "58:03",
+   "athlete": "Rodrigue Kwizera (BDI)",
+   "date": "25 October 2026",
+   "place": "Valencia"
+  },
+  {
+   "time": "58:06",
+   "athlete": "Andreas Almgren (SWE)",
+   "date": "20 September 2026",
+   "place": "Copenhagen"
+  },
+  {
+   "time": "58:07",
+   "athlete": "Abel Kipchumba (KEN)",
+   "date": "24 October 2021",
+   "place": "Valencia"
+  },
+  {
+   "time": "58:08",
+   "athlete": "Nicholas Kipkorir Kimeli (KEN)",
+   "date": "8 March 2026",
+   "place": "Lisboa"
+  },
+  {
+   "time": "58:09",
+   "athlete": "Thierry Ndikumwenayo (ESP)",
+   "date": "25 October 2026",
+   "place": "Valencia"
+  },
+  {
+   "time": "58:10",
+   "athlete": "Isaia Kipkoech Lasoi (KEN)",
+   "date": "15 September 2024",
+   "place": "Copenhagen"
+  },
+  {
+   "time": "58:11",
+   "athlete": "Philemon Kiplimo (KEN)",
+   "date": "6 December 2020",
+   "place": "Valencia"
+  },
+  {
+   "time": "58:12",
+   "athlete": "Vincent Kipruto (KEN)",
+   "date": "25 October 2026",
+   "place": "Valencia"
+  },
+  {
+   "time": "58:17",
+   "athlete": "Daniel Mateiko (KEN)",
+   "date": "27 October 2024",
+   "place": "Valencia"
+  },
+  {
+   "time": "58:23",
+   "athlete": "Zersenay Tadese (ERI)",
+   "date": "21 March 2010",
+   "place": "Lisbon"
+  },
+  {
+   "time": "58:23",
+   "athlete": "Birhanu Balew (BHR)",
+   "date": "14 February 2026",
+   "place": "Ras Al Khaimah"
+  },
+  {
+   "time": "58:24",
+   "athlete": "Vincent Kibet Langat (KEN)",
+   "date": "14 September 2025",
+   "place": "Copenhagen"
+  },
+  {
+   "time": "58:26",
+   "athlete": "Joshua Cheptegei (UGA)",
+   "date": "20 September 2026",
+   "place": "Copenhagen"
+  },
+  {
+   "time": "58:27",
+   "athlete": "Gilbert Kipkosgei Kiprotich (KEN)",
+   "date": "23 March 2025",
+   "place": "Malaga"
+  },
+  {
+   "time": "58:28",
+   "athlete": "Kennedy Kimutai (KEN)",
+   "date": "24 October 2021",
+   "place": "Valencia"
+  },
+  {
+   "time": "58:32",
+   "athlete": "Tadese Worku (ETH)",
+   "date": "25 October 2026",
+   "place": "Valencia"
+  },
+  {
+   "time": "58:33",
+   "athlete": "Samuel Wanjiru (KEN)",
+   "date": "17 March 2007",
+   "place": "The Hague"
+  },
+  {
+   "time": "58:33",
+   "athlete": "Jemal Yimer (ETH)",
+   "date": "28 October 2018",
+   "place": "Valencia"
+  }
+ ],
+ "Half marathon | Women": [
+  {
+   "time": "1:02:52",
+   "athlete": "Letesenbet Gidey (ETH)",
+   "date": "24 October 2021",
+   "place": "Valencia"
+  },
+  {
+   "time": "1:03:04",
+   "athlete": "Agnes Jebet Ngetich (KEN)",
+   "date": "27 October 2024",
+   "place": "Valencia"
+  },
+  {
+   "time": "1:03:21",
+   "athlete": "Fotyen Tesfay (ETH)",
+   "date": "27 October 2024",
+   "place": "Valencia"
+  },
+  {
+   "time": "1:03:32",
+   "athlete": "Lilian Kasait Rengeruk (KEN)",
+   "date": "27 October 2024",
+   "place": "Valencia"
+  },
+  {
+   "time": "1:03:51",
+   "athlete": "Yalemzerf Yehualaw (ETH)",
+   "date": "24 October 2021",
+   "place": "Valencia"
+  },
+  {
+   "time": "1:04:01",
+   "athlete": "Loice Chemnung (KEN)",
+   "date": "15 February 2026",
+   "place": "Barcelona"
+  },
+  {
+   "time": "1:04:02",
+   "athlete": "Ruth Chepng'etich (KEN)",
+   "date": "4 April 2021",
+   "place": "Istanbul"
+  },
+  {
+   "time": "1:04:13",
+   "athlete": "Joyciline Jepkosgei (KEN)",
+   "date": "16 February 2025",
+   "place": "Barcelona"
+  },
+  {
+   "time": "1:04:14",
+   "athlete": "Girmawit Gebrzihair (ETH)",
+   "date": "19 February 2022",
+   "place": "Ras al-Khaimah"
+  },
+  {
+   "time": "1:04:14",
+   "athlete": "Ejgayehu Taye (ETH)",
+   "date": "27 October 2024",
+   "place": "Valencia"
+  },
+  {
+   "time": "1:04:21",
+   "athlete": "Tsigie Gebreselama (ETH)",
+   "date": "9 March 2025",
+   "place": "Lisboa"
+  },
+  {
+   "time": "1:04:22",
+   "athlete": "Hellen Obiri (KEN)",
+   "date": "19 February 2022",
+   "place": "Ras al-Khaimah"
+  },
+  {
+   "time": "1:04:31",
+   "athlete": "Ababel Yeshaneh (ETH)",
+   "date": "21 February 2020",
+   "place": "Ras al-Khaimah"
+  },
+  {
+   "time": "1:04:36",
+   "athlete": "Sheila Chepkirui (KEN)",
+   "date": "19 February 2022",
+   "place": "Ras al-Khaimah"
+  },
+  {
+   "time": "1:04:37",
+   "athlete": "Irine Kimais (KEN)",
+   "date": "19 February 2023",
+   "place": "Barcelona"
+  },
+  {
+   "time": "1:04:37",
+   "athlete": "Sutume Kebede (ETH)",
+   "date": "14 January 2024",
+   "place": "Houston"
+  },
+  {
+   "time": "1:04:40",
+   "athlete": "Senbere Teferi (ETH)",
+   "date": "11 February 2024",
+   "place": "Barcelona"
+  },
+  {
+   "time": "1:04:44",
+   "athlete": "Likina Amebaw (ETH)",
+   "date": "14 September 2025",
+   "place": "Copenhagen"
+  },
+  {
+   "time": "1:04:46",
+   "athlete": "Margaret Kipkemboi (KEN)",
+   "date": "22 October 2023",
+   "place": "Valencia"
+  },
+  {
+   "time": "1:04:49",
+   "athlete": "Brigid Kosgei (KEN)",
+   "date": "21 February 2020",
+   "place": "Ras al-Khaimah"
+  },
+  {
+   "time": "1:04:49",
+   "athlete": "Fantaye Belayneh (ETH)",
+   "date": "11 January 2026",
+   "place": "Houston"
+  },
+  {
+   "time": "1:04:52",
+   "athlete": "Fancy Chemutai (KEN)",
+   "date": "9 February 2018",
+   "place": "Ras al-Khaimah"
+  },
+  {
+   "time": "1:04:53",
+   "athlete": "Irine Chepet Cheptai (KEN)",
+   "date": "22 October 2023",
+   "place": "Valencia"
+  },
+  {
+   "time": "1:04:55",
+   "athlete": "Mary Keitany (KEN)",
+   "date": "9 February 2018",
+   "place": "Ras al-Khaimah"
+  },
+  {
+   "time": "1:05:00",
+   "athlete": "Sharon Lokedi (KEN)",
+   "date": "14 September 2025",
+   "place": "Copenhagen"
+  }
+ ],
+ "Marathon | Men": [
+  {
+   "time": "1:59:30",
+   "athlete": "Sabastian Sawe",
+   "date": "26 April 2026",
+   "place": "London"
+  },
+  {
+   "time": "1:59:41",
+   "athlete": "Yomif Kejelcha",
+   "date": "26 April 2026",
+   "place": "London"
+  },
+  {
+   "time": "2:00:28",
+   "athlete": "Jacob Kiplimo",
+   "date": "26 April 2026",
+   "place": "London"
+  },
+  {
+   "time": "2:00:35",
+   "athlete": "Kelvin Kiptum",
+   "date": "8 October 2023",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:01:09",
+   "athlete": "Eliud Kipchoge",
+   "date": "25 September 2022",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:01:09",
+   "athlete": "Amos Kipruto",
+   "date": "11 October 2026",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:01:25",
+   "athlete": "Kiptum #2",
+   "date": "23 April 2023",
+   "place": "London"
+  },
+  {
+   "time": "2:01:39",
+   "athlete": "Kipchoge #2",
+   "date": "16 September 2018",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:01:39",
+   "athlete": "A. Kipruto #2",
+   "date": "26 April 2026",
+   "place": "London"
+  },
+  {
+   "time": "2:01:41",
+   "athlete": "Kenenisa Bekele",
+   "date": "29 September 2019",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:01:48",
+   "athlete": "Sisay Lemma",
+   "date": "3 December 2023",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:01:53",
+   "athlete": "Kiptum #3",
+   "date": "4 December 2022",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:02:05",
+   "athlete": "Sawe #2",
+   "date": "1 December 2024",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:02:16",
+   "athlete": "Benson Kipruto",
+   "date": "3 March 2024",
+   "place": "Tokyo"
+  },
+  {
+   "time": "2:02:16",
+   "athlete": "Sawe #3",
+   "date": "21 September 2025",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:02:23",
+   "athlete": "Kiplimo #2",
+   "date": "12 October 2025",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:02:24",
+   "athlete": "John Korir",
+   "date": "7 December 2025",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:02:27",
+   "athlete": "Sawe #4",
+   "date": "27 April 2025",
+   "place": "London"
+  },
+  {
+   "time": "2:02:37",
+   "athlete": "Kipchoge #3",
+   "date": "28 April 2019",
+   "place": "London"
+  },
+  {
+   "time": "2:02:38",
+   "athlete": "Deresa Geleta",
+   "date": "1 December 2024",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:02:40",
+   "athlete": "Kipchoge #4",
+   "date": "6 March 2022",
+   "place": "Tokyo"
+  },
+  {
+   "time": "2:02:42",
+   "athlete": "Kipchoge #5",
+   "date": "24 September 2023",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:02:44",
+   "athlete": "Korir #2",
+   "date": "13 October 2024",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:02:48",
+   "athlete": "Birhanu Legese",
+   "date": "29 September 2019",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:02:50",
+   "athlete": "Guye Adola",
+   "date": "27 September 2026",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:02:55",
+   "athlete": "Mosinet Geremew",
+   "date": "28 April 2019",
+   "place": "London"
+  },
+  {
+   "time": "2:02:55",
+   "athlete": "Timothy Kiplagat",
+   "date": "3 March 2024",
+   "place": "Tokyo"
+  },
+  {
+   "time": "2:02:56",
+   "athlete": "Tadese Takele",
+   "date": "11 October 2026",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:02:57",
+   "athlete": "Dennis Kipruto Kimetto",
+   "date": "28 September 2014",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:02:59",
+   "athlete": "Tamirat Tola",
+   "date": "26 April 2026",
+   "place": "London"
+  },
+  {
+   "time": "2:03:00",
+   "athlete": "Evans Chebet",
+   "date": "6 December 2020",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:03:00",
+   "athlete": "Gabriel Geay",
+   "date": "4 December 2022",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:03:04",
+   "athlete": "Lawrence Cherono",
+   "date": "6 December 2020",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:03:11",
+   "athlete": "Alexander Mutiso",
+   "date": "3 December 2023",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:03:11",
+   "athlete": "Tesfaye Deriba",
+   "date": "6 December 2026",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:03:13",
+   "athlete": "Emmanuel Kipchirchir Mutai",
+   "date": "28 September 2014",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:03:13",
+   "athlete": "Wilson Kipsang Kiprotich",
+   "date": "25 September 2016",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:03:13",
+   "athlete": "Vincent Kipkemoi",
+   "date": "24 September 2023",
+   "place": "Berlin"
+  }
+ ],
+ "Marathon | Women": [
+  {
+   "time": "2:09:56",
+   "athlete": "Ruth Chepng'etich",
+   "date": "13 October 2024",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:10:51",
+   "athlete": "Fotyen Tesfay",
+   "date": "15 March 2026",
+   "place": "Barcelona"
+  },
+  {
+   "time": "2:11:04",
+   "athlete": "Tigst Assefa",
+   "date": "27 September 2026",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:11:53",
+   "athlete": "Assefa #2",
+   "date": "24 September 2023",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:13:33",
+   "athlete": "Hawi Feysa",
+   "date": "11 October 2026",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:13:44",
+   "athlete": "Sifan Hassan",
+   "date": "8 October 2023",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:14:00",
+   "athlete": "Joyciline Jepkosgei",
+   "date": "7 December 2025",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:14:04",
+   "athlete": "Brigid Kosgei",
+   "date": "13 October 2019",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:14:07",
+   "athlete": "Sharon Lokedi",
+   "date": "11 October 2026",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:14:18",
+   "athlete": "Chepng'etich #2",
+   "date": "9 October 2022",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:14:29",
+   "athlete": "Kosgei #2",
+   "date": "1 March 2026",
+   "place": "Tokyo"
+  },
+  {
+   "time": "2:14:43",
+   "athlete": "Peres Jepchirchir",
+   "date": "7 December 2025",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:14:55",
+   "athlete": "Kosgei #3",
+   "date": "11 October 2026",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:14:57",
+   "athlete": "Feysa #2",
+   "date": "12 October 2025",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:14:58",
+   "athlete": "Amane Beriso Shankule",
+   "date": "4 December 2022",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:15:25",
+   "athlete": "Paula Radcliffe",
+   "date": "13 April 2003",
+   "place": "London"
+  },
+  {
+   "time": "2:15:31",
+   "athlete": "Agnes Jebet Ngetich",
+   "date": "6 December 2026",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:15:37",
+   "athlete": "Assefa #3",
+   "date": "25 September 2022",
+   "place": "Berlin"
+  },
+  {
+   "time": "2:15:37",
+   "athlete": "Chepng'etich #3",
+   "date": "8 October 2023",
+   "place": "Chicago"
+  },
+  {
+   "time": "2:15:41",
+   "athlete": "Assefa #4",
+   "date": "26 April 2026",
+   "place": "London"
+  },
+  {
+   "time": "2:15:50",
+   "athlete": "Assefa #5",
+   "date": "27 April 2025",
+   "place": "London"
+  },
+  {
+   "time": "2:15:51",
+   "athlete": "Worknesh Degefa",
+   "date": "3 December 2023",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:15:53",
+   "athlete": "Hellen Obiri",
+   "date": "26 April 2026",
+   "place": "London"
+  },
+  {
+   "time": "2:15:55",
+   "athlete": "Sutume Kebede",
+   "date": "3 March 2024",
+   "place": "Tokyo"
+  },
+  {
+   "time": "2:15:55",
+   "athlete": "Jepkosgei #2",
+   "date": "26 April 2026",
+   "place": "London"
+  },
+  {
+   "time": "2:16:07",
+   "athlete": "Tigist Ketema",
+   "date": "7 January 2024",
+   "place": "Dubai"
+  },
+  {
+   "time": "2:16:12",
+   "athlete": "Buze Diriba",
+   "date": "18 October 2026",
+   "place": "Amsterdam"
+  },
+  {
+   "time": "2:16:14",
+   "athlete": "Rosemary Wanjiru",
+   "date": "3 March 2024",
+   "place": "Tokyo"
+  },
+  {
+   "time": "2:16:17",
+   "athlete": "Magdalena Shauri",
+   "date": "6 December 2026",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:16:22",
+   "athlete": "Almaz Ayana",
+   "date": "3 December 2023",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:16:34",
+   "athlete": "Alemu Megertu",
+   "date": "21 April 2024",
+   "place": "London"
+  },
+  {
+   "time": "2:16:36",
+   "athlete": "Bertukan Welde",
+   "date": "1 March 2026",
+   "place": "Tokyo"
+  },
+  {
+   "time": "2:16:49",
+   "athlete": "Letesenbet Gidey",
+   "date": "4 December 2022",
+   "place": "Valencia"
+  },
+  {
+   "time": "2:16:52",
+   "athlete": "Yalemzerf Yehualaw",
+   "date": "20 October 2024",
+   "place": "Amsterdam"
+  },
+  {
+   "time": "2:16:53",
+   "athlete": "Bedatu Hirpa",
+   "date": "27 September 2026",
+   "place": "Berlin"
+  }
+ ]
+}
